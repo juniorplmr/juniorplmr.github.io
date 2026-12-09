@@ -1,5 +1,6 @@
 {
   "bron_url": "https://taxitco.nl/",
-  "google_profiel_url": "https://www.google.com/maps/search/?api=1&query=Taxi%20TCO%20Oldenzaal",
+  "google_profiel_url": "https://www.google.com/maps/search/?api=1&query=Taxi%20TCO%20Oldenzaal&query_place_id=ChIJMQweFzhbrEIRfyMTnlq7cM4",
+  "google_place_id": "ChIJMQweFzhbrEIRfyMTnlq7cM4",
   "trustindex_widget_id": ""
 }

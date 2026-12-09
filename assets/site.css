@@ -280,6 +280,14 @@ footer { background: var(--navy); color: #fff; padding: 29px 0 60px; }
 .review-summary p { margin: 4px 0 8px; }
 .review-summary a { display: inline-block; }
 .review-summary a img { width: 100px; height: auto; }
+.review-summary .review-maps-logo { width: auto; height: 18px; margin: 10px 10px 5px; }
+.review-attributions { color: #5e5e5e; }
+.review-card .review-photo { object-fit: cover; }
+.review-card .review-text { white-space: pre-line; }
+.review-card header a { color: inherit; }
+.review-stars-live { color: #adadad; font: 20px/1 Arial, sans-serif; letter-spacing: 1px; }
+.review-summary .review-stars-live { font-size: 30px; }
+.review-star-fill { background: linear-gradient(90deg, #f8b900 var(--star-fill), #adadad var(--star-fill)); background-clip: text; color: transparent; }
 .review-stars { display: inline-flex; vertical-align: middle; }
 .review-stars img { display: block; width: 16px; height: 16px; }
 .review-summary .review-stars img { width: 27px; height: 27px; }

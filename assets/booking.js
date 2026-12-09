@@ -1263,7 +1263,10 @@
         els.pickup.placeholder = root.dataset.pickup || 'Straat, huisnummer en plaats';
         els.dropoff.placeholder = root.dataset.dropoff || 'Straat, huisnummer en plaats';
         if (config.mapsKey) {
-            window.initTcoMap = initMap;
+            window.initTcoMap = function () {
+                document.dispatchEvent(new Event('tco:maps-ready'));
+                initMap();
+            };
             const script = document.createElement('script');
             script.src = 'https://maps.googleapis.com/maps/api/js?' + new URLSearchParams({
                 key: config.mapsKey, libraries: 'places', language: 'nl', region: 'NL',

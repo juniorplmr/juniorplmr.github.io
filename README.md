@@ -52,6 +52,10 @@ Voor Google Maps-adressuggesties, routekaart en geautomatiseerde prijsindicatie 
 
 ## Google-reviews
 
-Op de homepage staan vijfsterrenreviews met tekst uit de openbare Google-widget op de bestaande site. Op GitHub Pages haalt de meegeleverde workflow die bron bij publicatie en dagelijks opnieuw op. Het moment waarop een nieuwe Google-review verschijnt, hangt af van de verversing van de bronwidget. De ZIP bevat ook de laatste opgehaalde set.
+De Place ID van Taxi TCO Oldenzaal staat bij `google_place_id` in `content/reviews-instellingen.json`. De homepage toont Google-reviews rechtstreeks via Maps JavaScript API en Places API (New). Deze API levert een selectie van reviews en het totale aantal recensies. Het Google Maps-logo opent de volledige reviewlijst.
 
-Als de oude site wordt vervangen, zet dan bij `trustindex_widget_id` in `content/reviews-instellingen.json` de ID uit een zelfstandige Trustindex-widget. Die staat achter het vraagteken in de insluitcode, bijvoorbeeld `https://cdn.trustindex.io/loader.js?JOUW-ID`. Stel de gewenste filters dan in het Trustindex-account in. Je kunt ook een andere openbare WordPress-pagina met dezelfde Google-widget opgeven bij `bron_url`.
+Ga in GitHub naar **Settings → Secrets and variables → Actions → New repository secret** en voeg `GOOGLE_MAPS_BROWSER_KEY` toe met de waarde van de Google Maps-browsersleutel. Sta Maps JavaScript API, Places API (New) en de andere API's voor het boekingsformulier toe bij de sleutelbeperkingen. Beperk de sleutel tot de website-adressen waar het formulier en de reviews verschijnen. Start daarna **Actions → Website publiceren → Run workflow**. De sleutel staat in de gebouwde website en is zichtbaar voor de browser. Voor lokaal bouwen of Hostinger kan dezelfde omgevingsvariabele worden meegegeven aan `python3 build.py`, of kan de bestaande instelling `mapsKey` in `assets/booking-config.js` worden gebruikt.
+
+Bij een ontbrekende sleutel of als de browser de reviews niet kan ophalen, toont de homepage de eerder opgeslagen reviews met de knop naar Google Maps.
+
+Zolang `GOOGLE_MAPS_BROWSER_KEY` in GitHub niet is ingesteld, probeert de workflow de opgeslagen set te verversen via de openbare Google-widget op de bestaande site.
