@@ -162,28 +162,35 @@ def reviews_section():
     if widget_id:
         if not re.fullmatch(r'[A-Za-z0-9_-]+', widget_id):
             raise ValueError('Gebruik alleen de widget-ID uit de Trustindex-insluitcode.')
-        reviews = f'<script defer async src="https://cdn.trustindex.io/loader.js?{widget_id}"></script>'
-    else:
-        cards = []
-        for review in google_reviews:
-            name, text, photo, date = (escape(review[k]) for k in ('name', 'text', 'photo', 'date'))
-            avatar = f'<img src="{photo}" alt="" width="42" height="42" loading="lazy" referrerpolicy="no-referrer">' if photo else ''
-            verified = '<span class="review-verified" aria-label="Geverifieerd volgens de bron">✓</span>' if review['verified'] else ''
-            time = f'<time datetime="{date}">{date}</time>' if date else ''
-            body = f'<p>{text}</p>'
-            if len(review['text']) > 180:
-                teaser = escape(review['text'][:160].rsplit(' ', 1)[0])
-                body = f'<p class="review-excerpt">{teaser}…</p><details><summary>Lees verder</summary><p>{text}</p></details>'
-            cards.append(f'''<article class="review-card">
-<header>{avatar}<div><strong>{name}</strong>{time}</div><img class="review-google" src="https://cdn.trustindex.io/assets/platform/Google/icon.svg" alt="Google" width="22" height="22" loading="lazy"></header>
-<div class="review-rating"><span aria-label="5 van 5 sterren">★★★★★</span>{verified}</div>{body}</article>''')
-        reviews = f'''<div class="review-track" tabindex="0" aria-label="Google-reviews">{''.join(cards)}</div>
-<div class="review-controls" hidden><button type="button" data-review-step="-1" aria-label="Vorige review">←</button><button type="button" data-review-step="1" aria-label="Volgende review">→</button></div>
-<script defer src="/assets/reviews.js"></script>'''
-    return f'''<section class="block reviews-section" aria-labelledby="reviews-heading"><div class="wrap">
-<h2 id="reviews-heading">Google-reviews</h2>{reviews}
-<a class="review-source" href="{profile}">Bekijk alle reviews op Google ↗</a>
-</div></section>'''
+        return f'''<section class="block reviews-section" aria-label="Google-reviews"><div class="wrap">
+<script async src="https://cdn.trustindex.io/loader.js?{widget_id}"></script></div></section>'''
+
+    summary = json.loads((root / 'content/google-review-overzicht.json').read_text(encoding='utf-8'))
+    label = escape(summary.get('label') or 'Google-reviews')
+    count = summary.get('aantal')
+    count_line = f'<p>Gebaseerd op <strong>{escape(count)} recensies</strong></p>' if count else ''
+    star = '<img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="" width="17" height="17" loading="lazy">'
+    stars = star * 5
+    google = 'https://cdn.trustindex.io/assets/platform/Google'
+    cards = []
+    for review in google_reviews:
+        name, text, date = (escape(review[k]) for k in ('name', 'text', 'date'))
+        initial = escape(review['name'][:1].upper())
+        avatar = f'<span class="review-avatar" aria-hidden="true">{initial}</span>'
+        verified = '<span class="review-verified" aria-label="Geverifieerd volgens de bron">✓</span>' if review['verified'] else ''
+        time = f'<time datetime="{date}">{date}</time>' if date else ''
+        body = f'<p>{text}</p>'
+        if len(review['text']) > 180:
+            body = f'<p class="review-excerpt">{text}</p><details><summary>Lees verder</summary><p>{text}</p></details>'
+        cards.append(f'''<article class="review-card">
+<header>{avatar}<div><strong>{name}</strong>{time}</div><img class="review-google" src="{google}/icon.svg" alt="Google" width="17" height="17" loading="lazy"></header>
+<div class="review-rating"><span class="review-stars" role="img" aria-label="5 van 5 sterren">{stars}</span>{verified}</div>{body}</article>''')
+    return f'''<section class="reviews-section" aria-labelledby="reviews-heading"><div class="wrap">
+<div class="review-summary"><h2 id="reviews-heading">{label}</h2><div class="review-stars" aria-hidden="true">{stars}</div>{count_line}
+<a href="{profile}" aria-label="Bekijk alle reviews op Google"><img src="{google}/logo.svg" alt="Google" width="100" height="33" loading="lazy"></a></div>
+<div class="review-carousel"><div class="review-track" tabindex="0" aria-label="Google-reviews">{''.join(cards)}</div>
+<div class="review-controls" hidden><button type="button" data-review-step="-1" aria-label="Vorige review"></button><button type="button" data-review-step="1" aria-label="Volgende review"></button></div></div>
+<script defer src="/assets/reviews.js"></script></div></section>'''
 
 def render(p):
     n = p['name']

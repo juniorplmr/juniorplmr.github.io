@@ -2,6 +2,7 @@
 import argparse
 from datetime import datetime, timezone
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
@@ -53,4 +54,15 @@ if not reviews:
     raise SystemExit('Geen Google-reviews aangetroffen. De eerder opgeslagen versie blijft beschikbaar.')
 target = root / 'content/google-reviews.json'
 target.write_text(json.dumps(reviews[:12], ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+summaries = with_class(document, 'ti-header-grid')
+summary = {}
+if summaries:
+    heading = with_class(summaries[0], 'ti-rating-large')
+    count = re.search(r'(\d[\d.,]*)\s+recensies', summaries[0].text_content())
+    if heading:
+        summary['label'] = ' '.join(heading[0].text_content().split())
+    if count:
+        summary['aantal'] = count[1]
+(root / 'content/google-review-overzicht.json').write_text(
+    json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 print(f'{min(len(reviews), 12)} Google-reviews bijgewerkt.')
