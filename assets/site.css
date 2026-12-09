@@ -318,9 +318,13 @@ footer { background: var(--navy); color: #fff; padding: 29px 0 60px; }
 .review-controls button:last-child::before { transform: translateX(-1px) rotate(225deg); }
 .review-controls button:hover { background: #eaeaea; }
 @media(max-width: 790px) { .review-track { grid-auto-columns: calc((100% - 15px) / 2); } }
-@media(max-width: 570px) { .review-track { grid-auto-columns: 100%; } }
 .review-progress { display: none; }
 @media (max-width: 570px) {
+  .reviews-section .wrap { width: calc(100% - 20px); }
+  .review-carousel { padding-inline: 0; }
+  .review-track { grid-auto-columns: 100%; }
+  .review-controls { display: none; }
+  .review-card { min-height: 234px; padding: 20px; }
   .review-progress:not([hidden]) { display: block; position: relative; width: min(150px, 60%); height: 3px; margin: 20px auto 0; border-radius: 999px; background: #c1c1c1; overflow: hidden; }
   .review-progress span { position: absolute; inset-block: 0; border-radius: inherit; background: #545454; }
 }

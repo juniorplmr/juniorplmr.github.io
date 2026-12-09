@@ -252,7 +252,7 @@ def render(p):
 <link rel="canonical" href="{escape(canonical)}"><meta property="og:type" content="website">
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(description)}">
 <meta property="og:image" content="{escape(origin+hero)}"><meta property="og:url" content="{escape(canonical)}">
-<link rel="icon" href="/assets/logo.png"><link rel="stylesheet" href="/assets/booking.css"><link rel="stylesheet" href="/assets/site.css?v=2">
+<link rel="icon" href="/assets/logo.png"><link rel="stylesheet" href="/assets/booking.css"><link rel="stylesheet" href="/assets/site.css?v=3">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>
 <script defer src="/assets/mobile-nav.js"></script>
 <script defer src="/assets/booking-config.js"></script><script defer src="/assets/booking.js"></script>
