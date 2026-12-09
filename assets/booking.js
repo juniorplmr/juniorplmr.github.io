@@ -1,7 +1,8 @@
 
     (function(){
-        const config = window.TCOBooking;
         const root = document.getElementById('taxi-booking');
+        const pageSettings = JSON.parse(root.dataset.settings || '{}');
+        const config = { ...window.TCOBooking, ...pageSettings };
 
         function esc(str){
             if(typeof str !== 'string') return '';
@@ -215,7 +216,7 @@
                                     <input type="radio" name="taxi-booking-vehicle" id="taxi-booking-vehicle-auto" value="auto" checked>
                                     <label for="taxi-booking-vehicle-auto">
                                         <div class="tb-vehicle-media">
-                                            <img src="${config.afbeeldingen.auto}" alt="Mercedes E-Klasse">
+                                            <img src="${config.afbeeldingen.auto}" alt="${esc(config.altAuto)}">
                                         </div>
                                         <div class="tb-vehicle-title">${esc(config.voertuigen.auto.naam)}</div>
                                         <div class="tb-vehicle-sub">${esc(config.voertuigen.auto.personen)}</div>
@@ -229,7 +230,7 @@
                                     <input type="radio" name="taxi-booking-vehicle" id="taxi-booking-vehicle-bus" value="bus">
                                     <label for="taxi-booking-vehicle-bus">
                                         <div class="tb-vehicle-media">
-                                            <img class="tb-bus-img" src="${config.afbeeldingen.bus}" alt="Mercedes Bus">
+                                            <img class="tb-bus-img" src="${config.afbeeldingen.bus}" alt="${esc(config.altBus)}">
                                         </div>
                                         <div class="tb-vehicle-title">${esc(config.voertuigen.bus.naam)}</div>
                                         <div class="tb-vehicle-sub">${esc(config.voertuigen.bus.personen)}</div>
