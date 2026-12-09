@@ -195,7 +195,8 @@ def reviews_section():
 <p class="review-attributions" hidden></p></div>
 <div class="review-carousel"><div class="review-track" tabindex="0" aria-label="Google-reviews">{''.join(cards)}</div>
 <div class="review-controls" hidden><button type="button" data-review-step="-1" aria-label="Vorige review"></button><button type="button" data-review-step="1" aria-label="Volgende review"></button></div></div>
-<script defer src="/assets/reviews.js"></script></div></section>'''
+<div class="review-progress" aria-hidden="true" hidden><span></span></div>
+<script defer src="/assets/reviews.js?v=2"></script></div></section>'''
 
 def render(p):
     n = p['name']
@@ -251,7 +252,7 @@ def render(p):
 <link rel="canonical" href="{escape(canonical)}"><meta property="og:type" content="website">
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(description)}">
 <meta property="og:image" content="{escape(origin+hero)}"><meta property="og:url" content="{escape(canonical)}">
-<link rel="icon" href="/assets/logo.png"><link rel="stylesheet" href="/assets/booking.css"><link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/assets/logo.png"><link rel="stylesheet" href="/assets/booking.css"><link rel="stylesheet" href="/assets/site.css?v=2">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>
 <script defer src="/assets/mobile-nav.js"></script>
 <script defer src="/assets/booking-config.js"></script><script defer src="/assets/booking.js"></script>

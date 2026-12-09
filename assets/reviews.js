@@ -24,8 +24,28 @@ reviewControls.addEventListener('click', (event) => {
 
 const reviewSection = reviewTrack.closest('.reviews-section');
 const reviewPlaceId = reviewSection.dataset.googlePlaceId;
+const reviewProgress = reviewSection.querySelector('.review-progress');
+const reviewProgressThumb = reviewProgress?.firstElementChild;
 const numberFormat = new Intl.NumberFormat('nl-NL');
 const ratingFormat = new Intl.NumberFormat('nl-NL', { maximumFractionDigits: 1 });
+
+function updateReviewProgress() {
+    if (!reviewProgressThumb) return;
+    const { clientWidth, scrollWidth, scrollLeft } = reviewTrack;
+    const maxScroll = scrollWidth - clientWidth;
+    reviewProgress.hidden = maxScroll < 1;
+    if (reviewProgress.hidden) return;
+
+    const offset = Math.max(0, Math.min(scrollLeft, maxScroll));
+    reviewProgressThumb.style.width = (clientWidth / scrollWidth * 100) + '%';
+    reviewProgressThumb.style.left = (offset / scrollWidth * 100) + '%';
+}
+
+if (reviewProgressThumb) {
+    reviewTrack.addEventListener('scroll', updateReviewProgress, { passive: true });
+    window.addEventListener('resize', updateReviewProgress);
+    updateReviewProgress();
+}
 
 function reviewElement(tag, className, text) {
     const element = document.createElement(tag);
@@ -91,7 +111,11 @@ function reviewCard(review) {
     card.append(header);
     if (Number.isFinite(review.rating)) {
         const rating = reviewElement('div', 'review-rating');
-        rating.append(liveStars(review.rating));
+        const badge = reviewElement('span', 'review-verified', '✓');
+        badge.title = 'Review uit Google Maps';
+        badge.setAttribute('role', 'img');
+        badge.setAttribute('aria-label', 'Review uit Google Maps');
+        rating.append(liveStars(review.rating), badge);
         card.append(rating);
     }
     const text = review.text || review.originalText || '';
@@ -144,6 +168,7 @@ async function loadLiveReviews() {
         reviewTrack.replaceChildren(...cards);
         reviewTrack.scrollLeft = 0;
         reviewControls.hidden = cards.length < 2;
+        updateReviewProgress();
     } catch (error) {
         console.warn('Google-reviews konden niet live worden geladen.', error);
     }
