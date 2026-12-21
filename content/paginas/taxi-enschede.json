@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-enschede",
+  "name": "Enschede",
+  "kind": "place",
+  "volgorde": 8,
+  "seo_title": "Taxi Enschede | Taxi TCO",
+  "seo_description": "Plan een rit naar de Oude Markt, station Enschede, de Universiteit Twente of een adres in de regio.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Enschede",
+  "h1_subtitle": "",
+  "hero_text": "Taxi TCO verzorgt taxivervoer van en naar Enschede, waaronder station Enschede, Universiteit Twente, MST en zakelijke locaties. Reserveer vooraf uw rit.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Enschede",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Voor vervoer naar station Enschede, de Oude Markt, het centrum, een woonwijk of De Grolsch Veste. Bespreek uw terugrit vooraf bij een druk evenement.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Privé luchthavenvervoer van en naar Enschede voor vluchten vanaf Schiphol, Düsseldorf, FMO of Eindhoven. Geef uw vluchtgegevens door.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Zakelijk vervoer naar Kennispark, Universiteit Twente, kantoren, hotels en congreslocaties voor medewerkers en bezoekers.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Vervoer naar het MST, een kliniek of andere zorglocatie. Meld de juiste ingang, gewenste aankomsttijd en eventuele ondersteuning bij het instappen.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Taxi in Enschede voor stad, campus en station",
+  "intro": "Enschede is een bestemming voor werk, studie, medische afspraken en bezoekers. U kunt vervoer aanvragen vanaf Oldenzaal, Losser en andere plaatsen in Twente naar een adres in de stad, of omgekeerd. Voor een rit binnen Enschede of een langere transfer bespreken we de beschikbaarheid vooraf. Wij zorgen voor duidelijke afspraken over de route en ophaaltijd.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "de Oude Markt"
+        },
+        {
+          "label": "Trein",
+          "text": "station Enschede"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "de campus van de Universiteit Twente"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Enschede",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Enschede",
+      "paragraphs": [
+        "Wilt u vanaf station Enschede naar Losser, Oldenzaal of een hotel? Vermeld de stationuitgang en geef de aankomsttijd van uw trein door. Voor een afspraak in het centrum is een bereikbare straat een praktisch ophaalpunt."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Voor bezoekers van de Universiteit Twente en Kennispark is het handig om naast het adres ook de gebouwnaam te vermelden. Zo hoeft een zakelijke gast niet eerst op het terrein naar de juiste ingang te zoeken."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "Bij een wedstrijd, festival of andere drukke avond rond de Oude Markt en De Grolsch Veste kan de bereikbaarheid veranderen. Bespreek een ophaalpunt en de gewenste retourtijd vooraf. Voor vervoer buiten de directe regio blijft beschikbaarheid afhankelijk van de planning."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Na uw bezoek aan de universiteit door naar de stad",
+      "text": "Ontvangt u een gast op de campus en reist die daarna door naar een hotel of station in Hengelo? Regel beide trajecten vooraf. Bij meer reizigers kan een taxibus worden aangevraagd, bijvoorbeeld voor een groep deelnemers aan een zakelijke bijeenkomst."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij station Enschede?",
+      "answer": "Ja, u kunt vervoer vanaf station Enschede aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Losser",
+    "Hengelo",
+    "Oldenzaal"
+  ]
+}

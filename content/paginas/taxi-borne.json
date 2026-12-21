@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-borne",
+  "name": "Borne",
+  "kind": "place",
+  "volgorde": 11,
+  "seo_title": "Taxi Borne | Taxi TCO",
+  "seo_description": "Van een woonadres in Borne naar het station, een evenement in Oud Borne of een zakelijke afspraak in Hengelo.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Borne",
+  "h1_subtitle": "",
+  "hero_text": "Taxi nodig van of naar Borne? Vraag vervoer aan naar station Borne, Hengelo, een afspraak in de omgeving of een luchthaven.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Borne",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Van Oud Borne of een woonadres naar een station, familiebezoek, restaurant of een bestemming in Hengelo of Almelo.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Voor een vroege vlucht of late landing kunt u vanuit Borne vooraf vervoer aanvragen naar Schiphol, Düsseldorf, FMO of Eindhoven.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Regel een taxi voor een medewerker of gast naar een kantoor, hotel of vergadering in Borne, Hengelo of elders in Twente.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Voor vervoer naar een zorgafspraak in Borne, Hengelo of Almelo kunt u vooraf eventuele ondersteuning en de juiste ingang doorgeven.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Taxi vanuit Borne en Oud Borne",
+  "intro": "Borne ligt centraal tussen Hengelo en Almelo. Taxi TCO verzorgt vervoer op aanvraag voor inwoners, bezoekers en bedrijven die een comfortabele rit willen plannen. Voor zowel een korte afspraak als een langere reis kunt u uw adressen, het tijdstip en de passagiers doorgeven en de beschikbare mogelijkheden bespreken.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "Oud Borne"
+        },
+        {
+          "label": "Trein",
+          "text": "station Borne"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "de omgeving van het Kulturhus"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Borne",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Borne",
+      "paragraphs": [
+        "Reist u met de trein vanaf station Borne of Hengelo? Geef bij de aanvraag de gewenste aankomsttijd door. Wij kunnen dan vooraf bekijken welke ophaaltijd en route passend zijn."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Voor een bezoek aan Oud Borne, een familiebijeenkomst of een afspraak in de regio kunt u vervoer voor meerdere reizigers regelen. Meld wanneer iemand na afloop op een ander adres moet worden afgezet."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "De ritprijs wordt berekend aan de hand van route, tijd en voertuig. Voor een retour met een afwijkend vertrekadres kunt u twee trajecten aanvragen, zodat de ritgegevens duidelijk zijn."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Een kort bezoek tussen Borne en Hengelo",
+      "text": "Wilt u vanaf Borne een familiebezoek in Hengelo combineren met vervoer naar een station? Bespreek de tijden en adressen vooraf. Een afzonderlijke terugrit is handig wanneer een deel van het gezelschap eerder vertrekt."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij station Borne?",
+      "answer": "Ja, u kunt vervoer vanaf station Borne aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Hengelo",
+    "Almelo",
+    "Weerselo"
+  ]
+}

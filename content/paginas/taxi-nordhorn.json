@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-nordhorn",
+  "name": "Nordhorn",
+  "kind": "place",
+  "volgorde": 12,
+  "seo_title": "Taxi Nordhorn | Taxi TCO",
+  "seo_description": "Vraag een taxi aan naar het centrum van Nordhorn, de Vechtesee, een Duits station of uw adres in Nederland.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Nordhorn",
+  "h1_subtitle": "",
+  "hero_text": "Grensvervoer nodig tussen Nordhorn en Nederland? Taxi TCO helpt u met ritten naar Denekamp, Oldenzaal en andere Nederlandse bestemmingen op afspraak.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Nordhorn",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Vanuit Denekamp, Oldenzaal of een andere Nederlandse plaats naar een adres in Nordhorn, en voor de terugweg vanuit Duitsland naar Nederland.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Voor vervoer tussen Nordhorn en een luchthaven in Nederland of vanuit Nederland naar een Duitse luchthaven kunt u de reisgegevens vooraf bespreken.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Grensritten voor zakelijke gasten en medewerkers tussen Nordhorn en Nederlandse bedrijfslocaties, vergaderingen en hotels.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Geplande grensritten naar een zorglocatie tussen Nederland en Nordhorn. Bespreek vooraf de gewenste aankomsttijd en eventuele hulpmiddelen.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Taxi tussen Nordhorn, Denekamp en Twente",
+  "intro": "Nordhorn ligt vlak over de grens bij Denekamp. Voor een bezoek, hotelverblijf, afspraak of zakelijke reis tussen Nordhorn en Nederland kunt u vooraf taxivervoer aanvragen. Wij stemmen de route, passagiers, bagageruimte en gewenste ophaaltijd op elkaar af. Reserveer vooraf in verband met de aanrijtijd.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "de binnenstad van Nordhorn"
+        },
+        {
+          "label": "Trein",
+          "text": "Bahnhof Nordhorn"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "de Vechtesee"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Nordhorn",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Nordhorn",
+      "paragraphs": [
+        "Komt u vanuit Nederland naar het centrum van Nordhorn? Vul het Duitse adres volledig in, ook bij een hotel of station. Voor ophalen vanuit Nordhorn naar Nederland kunt u een tijdstip vooraf laten bevestigen."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Voor een dagje uit in Nordhorn, bijvoorbeeld rond de Vechtesee, kan een terugrit naar Denekamp of een andere Nederlandse plaats worden aangevraagd. Geef het bereikbare ophaalpunt en de passagiers door."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "Bereken de route tussen uw Nederlandse en Duitse adres of vraag rechtstreeks om een prijsindicatie. Bij een retour vanaf een andere plek kunt u de beide trajecten duidelijk apart opgeven."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Een dagtocht vanuit Denekamp naar Nordhorn",
+      "text": "Een dagtocht naar Nordhorn vanuit Denekamp kan worden gecombineerd met vervoer terug naar Nederland. Regel bij een groep vooraf alle afleveradressen en geef aan op welk tijdstip u verwacht klaar te zijn, zodat wij de beschikbaarheid kunnen beoordelen."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij Bahnhof Nordhorn?",
+      "answer": "Ja, u kunt vervoer vanaf Bahnhof Nordhorn aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Denekamp",
+    "Bad Bentheim",
+    "Ootmarsum"
+  ]
+}

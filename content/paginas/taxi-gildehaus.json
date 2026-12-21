@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-gildehaus",
+  "name": "Gildehaus",
+  "kind": "place",
+  "volgorde": 7,
+  "seo_title": "Taxi Gildehaus | Taxi TCO",
+  "seo_description": "Regel een taxi in Gildehaus voor uw verblijf, een afspraak in Bad Bentheim of een rit naar De Lutte en Oldenzaal.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Gildehaus",
+  "h1_subtitle": "",
+  "hero_text": "Taxi TCO verzorgt grensritten tussen Gildehaus en Nederland. Vraag vooraf vervoer aan van of naar uw verblijf, woonadres of zakelijke bestemming.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Gildehaus",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Van een adres of vakantieverblijf in Gildehaus naar Twente en vanuit Nederland naar Gildehaus. Meld ook eventuele tussenstops vooraf.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Voor een rit tussen Gildehaus en een Nederlandse luchthaven of vanuit Nederland naar een Duitse luchthaven kunt u een prijsindicatie aanvragen.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Vervoer voor grensoverschrijdende afspraken tussen een bedrijf of hotel in Gildehaus en een Nederlandse bestemming.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Bespreek vervoer tussen Gildehaus en een Nederlandse zorglocatie wanneer een geplande medische afspraak om taxivervoer vraagt.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Grensvervoer vanuit Gildehaus",
+  "intro": "Gildehaus ligt dicht bij De Lutte en Oldenzaal. Een taxi kan daarom een praktische oplossing zijn voor bezoekers en inwoners die over de grens moeten reizen. Wij stemmen de rit af op de gewenste tijd, het aantal passagiers en de bagage. Vervoer kan worden aangevraagd voor een enkele reis of een afgesproken retour.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "de dorpskern van Gildehaus"
+        },
+        {
+          "label": "Trein",
+          "text": "Bahnhof Bad Bentheim"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "de Ostmühle"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Gildehaus",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Gildehaus",
+      "paragraphs": [
+        "Geef bij een vakantieadres het volledige Duitse straatadres op en vermeld dat het in Gildehaus ligt. Voor een rit naar Nederland kan de chauffeur zo het juiste adres vinden."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Na familiebezoek, een wandeling of een verblijf in Gildehaus kunt u een terugrit naar Nederland vooraf regelen. Voor een gezelschap van vijf tot acht personen kan een taxibus worden aangevraagd."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "Vraag bij de boeking aan welke ophaaltijd bij uw grensrit past. De chauffeur vertrekt vanuit het werkgebied in Nederland; bij een rit vanuit Duitsland is vooraf afstemmen daarom verstandig."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Vertrekken vanaf een vakantieadres",
+      "text": "Vertrekt u vanuit een vakantieverblijf in Gildehaus terug naar Nederland? Zorg dat alle reizigers bij het afgesproken punt klaarstaan en vermeld het aantal koffers. U kunt meerdere Nederlandse afleveradressen in de aanvraag opnemen."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij Bahnhof Bad Bentheim?",
+      "answer": "Ja, u kunt vervoer vanaf Bahnhof Bad Bentheim aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Bad Bentheim",
+    "De Lutte",
+    "Oldenzaal"
+  ]
+}

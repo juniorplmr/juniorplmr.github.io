@@ -1,0 +1,156 @@
+{
+  "slug": "taxi-oldenzaal-schiphol",
+  "name": "Schiphol vanuit Oldenzaal",
+  "kind": "airport",
+  "volgorde": 16,
+  "seo_title": "Taxi Schiphol vanuit Oldenzaal | Taxi TCO",
+  "seo_description": "Vertrekt u samen vanuit Oldenzaal, laat dan weten of iedereen op één adres instapt. Bij meerdere adressen in de stad moet de vertrektijd vanaf het eerste adres vroeg genoeg zijn.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Schiphol vanuit Oldenzaal",
+  "h1_subtitle": "",
+  "hero_text": "Reis rechtstreeks van Oldenzaal naar Schiphol. Reserveer vooraf uw airport taxi voor een vakantie, zakenreis of ophalen na een terugvlucht.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Straat, huisnummer en plaats",
+  "booking_destination": "Amsterdam Airport Schiphol (AMS), Nederland",
+  "headline": "Uw luchthavenrit naar AMS",
+  "intro": "Voor een vlucht vanaf Amsterdam Airport Schiphol is comfortabel vervoer van deur tot terminal een alternatief voor parkeren of reizen met veel bagage in het openbaar vervoer. Taxi TCO haalt u op in Oldenzaal en brengt u naar de afgesproken vertrekhal. Ook vertrek vroeg in de ochtend of terugkeer laat in de avond kan op reservering worden gepland.",
+  "image": "airport.webp",
+  "checklists": [
+    {
+      "heading": "Heen naar AMS",
+      "items": [
+        {
+          "label": "Ophaaladres",
+          "text": "Straat, huisnummer en eventuele tussenstops"
+        },
+        {
+          "label": "Vertrekhal",
+          "text": "Schiphol vanuit Oldenzaal · AMS"
+        },
+        {
+          "label": "Timing",
+          "text": "Gewenste aankomsttijd bij de vertrekhal"
+        }
+      ]
+    },
+    {
+      "heading": "Terug vanaf AMS",
+      "items": [
+        {
+          "label": "Vlucht",
+          "text": "Vluchtnummer en geplande landingstijd"
+        },
+        {
+          "label": "Ophaalpunt",
+          "text": "Spreek na het ophalen van uw bagage een uitgang af"
+        },
+        {
+          "label": "Naar huis",
+          "text": "Geef het afleveradres en eventuele extra stops door"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Samen naar de luchthaven",
+      "paragraphs": [
+        "Vertrekt u vanuit meerdere wijken van Oldenzaal? Voeg alle ophaaladressen toe en geef door hoe laat u op Schiphol wilt zijn. Houd rekening met de door de luchtvaartmaatschappij geadviseerde check-in tijd."
+      ]
+    },
+    {
+      "heading": "Extra bagage",
+      "paragraphs": [
+        "Bij een gezinsvakantie kunnen koffers, kinderwagen en handbagage samen veel ruimte innemen. Geef vooraf aan hoeveel reizigers en bagagestukken mee moeten."
+      ]
+    },
+    {
+      "heading": "Ophalen bij AMS",
+      "paragraphs": [
+        "Komt u terug op Schiphol? Geef vooraf het vluchtnummer, de verwachte landing en uw afleveradres in Oldenzaal door. Neem na aankomst contact op om het afgesproken ophaalpunt te bevestigen."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Vertrek vanaf een woonadres in Oldenzaal",
+      "text": "Bij een rit met meerdere huishoudens kan de chauffeur verschillende adressen in Oldenzaal aandoen. Geef de tussenstops aan voordat u de prijs berekent. Ook de terugrit kunt u apart aanvragen wanneer uw terugvlucht later wordt vastgesteld."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Waar stap ik in bij AMS?",
+      "answer": "Geef uw vluchtnummer, aankomstdatum en mobiele nummer door bij het aanvragen van de terugrit. Na de landing en het ophalen van uw bagage spreekt u met Taxi TCO een herkenbaar ophaalpunt bij de luchthaven af. Neem bij vertraging zo snel mogelijk contact op."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxi bij een luchthaventerminal",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Oldenzaal",
+    "De Lutte",
+    "Losser"
+  ]
+}

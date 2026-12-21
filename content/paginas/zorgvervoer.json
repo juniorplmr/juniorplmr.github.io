@@ -1,0 +1,168 @@
+{
+  "slug": "zorgvervoer",
+  "name": "Zorgvervoer",
+  "kind": "service",
+  "volgorde": 23,
+  "seo_title": "Zorgvervoer | Taxi TCO",
+  "seo_description": "Bespreek taxivervoer naar uw afspraak bij een zorgverlener vanuit Oldenzaal of omgeving.",
+  "hero_label": "Taxi TCO",
+  "h1": "Zorgvervoer",
+  "h1_subtitle": "",
+  "hero_text": "Taxivervoer naar uw huisarts, ziekenhuis, kliniek of andere zorgafspraak. Bespreek vooraf uw ophaaltijd, eventuele begeleiding en benodigde ruimte.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Straat, huisnummer en plaats",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "headline": "Een taxi naar uw zorgafspraak",
+  "intro": "Taxi TCO verzorgt geplande ritten naar zorglocaties in Oldenzaal, Enschede, Hengelo, Almelo en de regio. Wij richten ons op persoonlijk, rustig en comfortabel vervoer. Geef bij uw aanvraag aan wanneer u zich moet melden en of u extra tijd nodig heeft bij het instappen. Ook wanneer iemand een rit voor een familielid regelt, kunnen de afspraken vooraf worden afgestemd.",
+  "image": "zorg.webp",
+  "checklists": [
+    {
+      "heading": "Uw rit voorbereiden",
+      "items": [
+        {
+          "label": "Vertrek",
+          "text": "Ophaaladres en gewenste vertrektijd"
+        },
+        {
+          "label": "Aankomst",
+          "text": "Bestemming en zo nodig de juiste ingang"
+        },
+        {
+          "label": "Reizigers",
+          "text": "Aantal personen en ruimte voor bagage of hulpmiddelen"
+        }
+      ]
+    },
+    {
+      "heading": "Ook vervoer terug?",
+      "items": [
+        {
+          "label": "Enkele rit",
+          "text": "Kies één traject met een eigen ophaaltijd"
+        },
+        {
+          "label": "Retour",
+          "text": "Geef beide datums en tijden op"
+        },
+        {
+          "label": "Wijzigingen",
+          "text": "Neem contact op zodra uw planning verandert"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Van huis naar de juiste ingang",
+      "paragraphs": [
+        "Geef het exacte adres van de zorglocatie door en indien van toepassing de juiste ingang. Vermeld ook de tijd waarop u zich moet melden. Dit is bijvoorbeeld belangrijk bij een polikliniek met meerdere gebouwen."
+      ]
+    },
+    {
+      "heading": "Ruimte voor begeleiding en hulpmiddelen",
+      "paragraphs": [
+        "Meld of een begeleider meereist en of u een hulpmiddel mee wilt nemen. Geef aan of dat hulpmiddel kan worden ingeklapt, zodat wij vooraf kunnen beoordelen welk voertuig geschikt is."
+      ]
+    },
+    {
+      "heading": "De terugweg na uw afspraak",
+      "paragraphs": [
+        "Weet u wanneer de afspraak klaar is? Dan kunt u een retourrit aanvragen. Wanneer de eindtijd onzeker is, bespreekt u vooraf hoe de terugweg geregeld kan worden en wie contact opneemt."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Vanuit De Lutte of Losser naar een afspraak in de regio",
+      "text": "Ook voor afspraken buiten uw eigen woonplaats kunt u vervoer aanvragen, bijvoorbeeld vanuit De Lutte of Losser naar een zorglocatie elders in Twente. Vermeld het precieze bestemmingsadres."
+    },
+    {
+      "heading": "Rustig vertrekken vanaf huis",
+      "text": "Als u extra tijd nodig heeft om vanaf huis gereed te komen of iemand u bij vertrek begeleidt, vermeld dat vooraf. Geef bij een appartement aan welke ingang bereikbaar is."
+    },
+    {
+      "heading": "Na een bezoek verder naar huis of familie",
+      "text": "Na een medische afspraak kunt u terug naar uw woning of naar een ander adres. Geef in de aanvraag de gewenste bestemming van de terugrit door en bespreek wanneer die kan plaatsvinden."
+    },
+    {
+      "heading": "Vragen over de rit vóór vertrek",
+      "text": "Voor vragen over vergoeding van zorgvervoer neemt u contact op met uw zorgverzekeraar of vervoersorganisatie. Bespreek een eventuele indicatie of bijzondere vervoersbehoefte vooraf, zodat duidelijk is of de rit verzorgd kan worden."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Hoe vraag ik zorgvervoer aan?",
+      "answer": "Gebruik het formulier bovenaan of bel ons om de route, ophaaltijd en eventuele bijzonderheden af te stemmen."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxi voor zorgvervoer",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Oldenzaal",
+    "De Lutte",
+    "Hengelo"
+  ]
+}

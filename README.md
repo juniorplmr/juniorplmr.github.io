@@ -2,42 +2,41 @@
 
 ## Inhoud aanpassen
 
-- Plaatsen en homepage staan in `content/plaatsen.txt`.
-- Luchthavens staan in `content/airports.txt`.
-- Diensten staan in `content/diensten.txt`.
-- Extra lokale en dienstteksten staan in de bestanden die beginnen met `verdieping`.
-- In de tekstbestanden staat één pagina per regel. Het teken `|` scheidt de velden.
-- Open `content/pagina-instellingen.json` voor de SEO-titel, metabeschrijving, alt-teksten en kortingen per pagina. Boven iedere set instellingen staat de URL-slug. Voor de homepage is dat `home`.
-- Plaats nieuwe afbeeldingen in `assets/` en verwijs naar de bestandsnaam in `image`.
-- Websiteopmaak staat in `assets/site.css`. Het ritformulier staat in `assets/booking.js` en de bijbehorende instellingen in `assets/booking-config.js`.
+Alle 24 pagina's hebben een eigen JSON-bestand in `content/paginas/`. Open bijvoorbeeld:
 
-Bijvoorbeeld:
+- `taxi-oldenzaal.json` voor de homepage.
+- `taxi-losser.json` voor Taxi Losser.
+- `taxi-dusseldorf-airport.json` voor Düsseldorf Airport.
+- `zakelijk-vervoer.json` voor zakelijk vervoer.
 
-```json
-{
-  "taxi-losser": {
-    "seo_title": "Taxi Losser | Rit aanvragen",
-    "seo_description": "Plan uw taxi van en naar Losser. Vraag vervoer naar uw afspraak, station of luchthaven aan.",
-    "image": "taxi.webp",
-    "alt_tekst": {"paginafoto": "Taxibord op het dak van een taxi"},
-    "kortingen": [{"vanaf_km": 30, "korting_pct": 20}],
-    "hero_text": "Vraag uw rit vanuit Losser aan.",
-    "body": [
-      {"heading": "Taxi in Losser", "paragraphs": ["Uw eigen tekst."]}
-    ]
-  }
-}
-```
+In elk bestand staan alle pagina-inhoud en instellingen bij elkaar:
+
+| Veld | Waar staat het op de pagina? |
+| --- | --- |
+| `h1`, `h1_subtitle`, `hero_text` | Grote kop en tekst in de eerste blauwe sectie |
+| `dienstkaarten` | Koppen, teksten, afbeeldingen en knoppen van de vier diensten (plaatspagina's) |
+| `headline`, `intro`, `image` | Introductiekop, tekst en foto onder de diensten of de eerste sectie |
+| `checklists` | Twee blokken met ritinformatie |
+| `body`, `extra` | Inhoud van de tekstblokken en uitklapbare secties |
+| `faq` | Veelgestelde vragen en antwoorden |
+| `ride_cta`, `contact` | Koppen en teksten van de oproepen om een rit aan te vragen |
+| `seo_title`, `seo_description` | SEO-titel en metabeschrijving |
+| `alt_tekst` | Alternatieve teksten voor afbeeldingen |
+| `kortingen` | Kortingsgrenzen en percentages voor deze pagina |
+
+Pas de gewenste tekst tussen de dubbele aanhalingstekens aan. Laat de JSON-structuur, komma's en veldnamen staan. Afbeeldingen horen in `assets/`. Verwijs naar de bestandsnaam in `image` of de betreffende dienstkaart. De velden `slug`, `kind` en `volgorde` bepalen de URL, het paginatype en de menuvolgorde.
+
+De gedeelde navigatie, footer en vormgeving komen uit `build.py` en `assets/site.css`. De algemene boekingsmodule staat in `assets/booking.js` en `assets/booking-config.js`. De reviews worden rechtstreeks vanuit Google geladen.
 
 ## Bewerken op GitHub
 
-1. Leg de bestanden uit de ZIP in de hoofdmap van je repository. In die map moeten `build.py`, `content`, `assets` en `.github/workflows/website.yml` staan. De map `.github` kan in je bestandsbeheer verborgen zijn.
-2. Open op GitHub **Settings → Pages** en selecteer bij **Source** de optie **GitHub Actions**. Ga vervolgens naar **Actions → Website publiceren → Run workflow** voor de eerste publicatie.
-3. Open **Code → content → pagina-instellingen.json** en klik op het potlood. Zoek de pagina, bijvoorbeeld `taxi-losser`. Pas de waarden aan en klik op **Commit changes**. Vanuit de standaardbranch bouwt en publiceert de workflow de pagina’s opnieuw. Volg de status op **Actions**.
+1. Open je repository en ga naar **Code → content → paginas**.
+2. Open het JSON-bestand van de pagina die je wilt aanpassen en klik op het potlood.
+3. Pas de tekst of instellingen aan en klik op **Commit changes**. De website wordt automatisch opnieuw gebouwd en gepubliceerd. Volg de status op **Actions**.
 
-`seo_title` is de SEO-titel en `seo_description` de metabeschrijving. Bij `alt_tekst` staat per afbeelding de alternatieve tekst. Staat een afbeelding alleen ter versiering op de pagina, dan mag de waarde leeg zijn.
+Voor een nieuwe installatie moeten `build.py`, `content`, `assets` en `.github/workflows/website.yml` in de hoofdmap van de repository staan. Selecteer in **Settings → Pages** bij **Source** de optie **GitHub Actions**. Ga naar **Actions → Website publiceren → Run workflow** voor de eerste publicatie.
 
-Bij `kortingen` is `vanaf_km` de afstandsgrens en `korting_pct` het percentage. Vanaf die afstand kan de korting worden toegepast. Als meerdere regels passen, gebruikt het formulier het hoogste passende percentage. Gebruik `"kortingen": []` voor een pagina zonder korting. De startwaarden zijn overgenomen van de bestaande site. Wijzigingen gelden per pagina.
+Bij `kortingen` is `vanaf_km` de afstandsgrens en `korting_pct` het percentage. Vanaf die afstand kan de korting worden toegepast. Als meerdere regels passen, gebruikt het formulier het hoogste passende percentage. Gebruik `"kortingen": []` voor een pagina zonder korting. Wijzigingen gelden per pagina.
 
 ## Lokaal bouwen en uploaden naar Hostinger
 

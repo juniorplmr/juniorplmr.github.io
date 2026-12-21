@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-bad-bentheim",
+  "name": "Bad Bentheim",
+  "kind": "place",
+  "volgorde": 6,
+  "seo_title": "Taxi Bad Bentheim | Taxi TCO",
+  "seo_description": "Plan uw vervoer naar de Burg Bentheim, Bahnhof Bad Bentheim, een verblijf in de stad of een adres in Nederland.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Bad Bentheim",
+  "h1_subtitle": "",
+  "hero_text": "Vervoer nodig tussen Bad Bentheim en Nederland? Taxi TCO verzorgt grensritten op afspraak, bijvoorbeeld vanaf het station naar Twente of vanuit Nederland naar uw hotel in Bad Bentheim.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Bad Bentheim",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Van Bahnhof Bad Bentheim of een verblijf in de stad naar Nederland, en vanuit Twente naar Bad Bentheim. Vooraf reserveren is aan te raden.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Vertrekt u vanuit Nederland via een Duitse luchthaven of reist u vanaf Bad Bentheim naar een Nederlandse luchthaven? Bespreek de route, vlucht en bagage vooraf.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Grensoverschrijdend vervoer voor bedrijven en gasten tussen Bad Bentheim en locaties in Nederland, zoals een kantoor of hotel in Oldenzaal.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Gepland vervoer tussen Nederland en een zorglocatie of verblijf in Bad Bentheim. Geef bij de aanvraag eventuele begeleidings- en instapbehoeften door.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Taxi tussen Bad Bentheim en Twente",
+  "intro": "U kunt contact opnemen voor een taxi tussen Bad Bentheim en onder meer De Lutte, Oldenzaal, Losser en Enschede. Handig bij treinreizen, hotelverblijven, zakelijke afspraken of familiebezoek over de grens. Reserveer vooraf, zodat wij rekening kunnen houden met de aanrijtijd en de geplande aansluiting.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "Burg Bentheim"
+        },
+        {
+          "label": "Trein",
+          "text": "Bahnhof Bad Bentheim"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "het kuurgebied van Bad Bentheim"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Bad Bentheim",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Bad Bentheim",
+      "paragraphs": [
+        "Reist u via Bahnhof Bad Bentheim verder richting Nederland? Geef het treinnummer of de aankomsttijd en het Nederlandse afleveradres door. Bij een vertraging neemt u contact met ons op om een nieuwe ophaalafspraak te bespreken."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Bezoekers van Burg Bentheim of het kuurgebied kunnen vooraf vervoer van en naar Nederland reserveren. Als het terrein hellend is of iemand moeilijk loopt, vermeld dan een goed bereikbaar ophaalpunt."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "Een grensrit vraagt om een duidelijk vertrekadres in het ene land en een bestemming in het andere. U kunt in het formulier beide landen opgeven en een prijsindicatie aanvragen."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Van het station naar een Nederlands verblijf",
+      "text": "Komt u met de trein in Bad Bentheim aan voor een verblijf in De Lutte of Oldenzaal? Regel de Nederlandse bestemming vooraf. De chauffeur kan dan de bevestigde ophaaltijd afstemmen op uw aankomst en u hoeft met koffers geen extra vervoer te zoeken."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij Bahnhof Bad Bentheim?",
+      "answer": "Ja, u kunt vervoer vanaf Bahnhof Bad Bentheim aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Gildehaus",
+    "De Lutte",
+    "Oldenzaal"
+  ]
+}

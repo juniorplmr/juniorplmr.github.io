@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-denekamp",
+  "name": "Denekamp",
+  "kind": "place",
+  "volgorde": 1,
+  "seo_title": "Taxi Denekamp | Taxi TCO",
+  "seo_description": "Regel een taxi in Denekamp voor een diner, een bezoek aan Singraven of een rit naar Oldenzaal en verder.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Denekamp",
+  "h1_subtitle": "",
+  "hero_text": "Zoekt u een taxi in Denekamp? Taxi TCO verzorgt ritten naar woonadressen, afspraken, stations, zorglocaties en luchthavens. Vraag eenvoudig vooraf uw ritprijs aan.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Denekamp",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Voor dagelijkse ritten, familiebezoek, uit eten in Denekamp of een aansluiting op de trein in Oldenzaal. Ook vervoer voor groepen is op aanvraag mogelijk.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Plan uw transfer vanuit Denekamp naar FMO, Düsseldorf, Schiphol of Eindhoven. Vraag bij een retour ook vervoer vanaf het vliegveld terug naar Denekamp aan.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Laat een medewerker of zakelijke gast ophalen bij een kantoor, hotel of bijeenkomst in Dinkelland. Voor meerdere ritten kunnen afspraken vooraf worden afgestemd.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Vervoer naar een medische afspraak in de regio, bijvoorbeeld in Oldenzaal of Enschede. Meld het wanneer u hulp bij het instappen of ruimte voor een hulpmiddel nodig heeft.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Van Singraven tot het centrum van Denekamp",
+  "intro": "Van het centrum van Denekamp naar Oldenzaal, Losser, Ootmarsum of een andere bestemming: wij verzorgen persoonlijk vervoer op afspraak. Ook een langere rit naar een ziekenhuis, hotel of luchthaven is mogelijk. Geef bij het aanvragen uw ophaaltijd en het aantal reizigers door, zodat wij kunnen bekijken welk voertuig beschikbaar is.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "het Nicolaasplein"
+        },
+        {
+          "label": "Trein",
+          "text": "station Oldenzaal"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "landgoed Singraven"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Denekamp",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Denekamp",
+      "paragraphs": [
+        "Voor een vroege trein vanuit Oldenzaal of een afspraak in de omgeving van Denekamp kunt u uw vertrek vooraf vastleggen. Vermeld de gewenste aankomsttijd als die belangrijk is, bijvoorbeeld bij een treinverbinding of behandeling."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Bezoekt u landgoed Singraven, een bruiloft of een restaurant met familie? Reserveer een taxi voor de heen- en terugweg. Wij kunnen vooraf bekijken of een gezamenlijke rit met een taxibus past bij het aantal passagiers."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "Wilt u weten wat een taxi vanuit Denekamp kost? Vul uw route in het formulier in. Voor een rit naar Duitsland of een bestemming verder in Nederland kunt u de prijs en beschikbaarheid samen met ons bespreken."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Met gasten van Singraven naar hun verblijf",
+      "text": "Regelt u vervoer voor feestgasten bij Singraven? Geef de feestlocatie, gewenste vertrektijd en alle afleveradressen door. Een taxibus kan geschikt zijn voor gasten die dezelfde richting op gaan. Vervoer tussen Denekamp en Nederland of over de grens kan worden aangevraagd; wij bevestigen de ritplanning vooraf."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij station Oldenzaal?",
+      "answer": "Ja, u kunt vervoer vanaf station Oldenzaal aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Oldenzaal",
+    "Ootmarsum",
+    "Nordhorn"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-de-lutte",
+  "name": "De Lutte",
+  "kind": "place",
+  "volgorde": 5,
+  "seo_title": "Taxi De Lutte | Taxi TCO",
+  "seo_description": "Van een hotel in De Lutte naar station Oldenzaal, een wandeling bij het Lutterzand of een rit over de Duitse grens.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi De Lutte",
+  "h1_subtitle": "",
+  "hero_text": "Taxi TCO is gevestigd in De Lutte. Vraag comfortabel vervoer aan naar Oldenzaal, uw hotel, een station, een zorgafspraak of een bestemming over de grens.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in De Lutte",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Vervoer vanaf uw woning of hotel naar station Oldenzaal, een restaurant, familie of een adres in Losser. Ook een vooraf geplande retourrit.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Vanuit De Lutte naar Münster/Osnabrück Airport, Düsseldorf, Schiphol of Eindhoven, inclusief uw koffers en eventueel een terugrit.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Een taxi voor hotelgasten, medewerkers of zakelijke bezoekers die doorreizen van De Lutte naar een afspraak, station of luchthaven.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Vervoer voor afspraken bij een huisarts, ziekenhuis of andere zorglocatie in de omgeving. Meld vooraf eventuele ondersteuning bij het instappen.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Uw taxi naar De Lutte en het Twentse buitengebied",
+  "intro": "Vanuit De Lutte verzorgen wij taxiritten naar omliggende dorpen, steden en luchthavens in Nederland en Duitsland. Wij zijn bekend met de omgeving en kunnen vervoer voor inwoners, hotelgasten en zakelijke reizigers vooraf afstemmen. Voor een vertrek vanuit uw accommodatie of een vroege luchthavenrit kunt u de ritprijs en beschikbaarheid bespreken.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "de dorpskern van De Lutte"
+        },
+        {
+          "label": "Trein",
+          "text": "station Oldenzaal"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "het Lutterzand"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in De Lutte",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in De Lutte",
+      "paragraphs": [
+        "Verblijft u in een hotel of vakantiehuis in De Lutte? U kunt een rit aanvragen naar station Oldenzaal of een bestemming in Nederland of Duitsland. Geef bij een treinreis uw vertrektijd door, zodat de ophaaltijd daarop kan worden afgestemd."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Na een dag bij het Lutterzand of een bezoek aan vrienden kunt u een taxi naar uw hotel of woonadres reserveren. Bij een natuurgebied is een goed bereikbare ingang of parkeerplaats als afspreekpunt belangrijk."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "Voor grensvervoer tussen De Lutte en bijvoorbeeld Bad Bentheim kunt u de Nederlandse en Duitse adressen invullen. Geef de geplande reisdatum, het tijdstip en de bagage door; wij bevestigen de beschikbaarheid."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Na uw verblijf door naar Duitsland",
+      "text": "Een rit vanuit De Lutte over de grens is handig voor wie via Bahnhof Bad Bentheim verder reist of in Duitsland verblijft. Vermeld het precieze bestemmingsadres, omdat een station, hotel of woning verschillende afzetpunten heeft. Ook de terugrit naar Nederland is vooraf aan te vragen."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij station Oldenzaal?",
+      "answer": "Ja, u kunt vervoer vanaf station Oldenzaal aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Oldenzaal",
+    "Losser",
+    "Bad Bentheim"
+  ]
+}

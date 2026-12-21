@@ -1,0 +1,187 @@
+{
+  "slug": "",
+  "name": "Oldenzaal",
+  "kind": "place",
+  "volgorde": 0,
+  "seo_title": "Taxi Oldenzaal | Taxi TCO",
+  "seo_description": "Van de Groote Markt naar station Oldenzaal, een adres in De Thij of een vlucht vanaf Düsseldorf: plan uw taxi vanuit Oldenzaal.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Oldenzaal",
+  "h1_subtitle": "en omstreken",
+  "hero_text": "Voor een taxi in Oldenzaal en omgeving kunt u bij Taxi TCO terecht. Van een korte rit naar het station tot zakelijk vervoer en een privérit naar het vliegveld: wij stemmen het vervoer af op uw planning.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Oldenzaal",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Van een woonadres naar het centrum, station Oldenzaal, familiebezoek of een restaurant. Reserveer ook uw terugrit als u later weer naar huis wilt.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Rechtstreeks vanuit Oldenzaal naar Schiphol, Düsseldorf, Eindhoven of Münster/Osnabrück. Geef uw vluchttijd, aantal reizigers en koffers op.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Taxivervoer voor medewerkers, klanten en gasten naar kantoren, hotels, vergaderingen en stations. Een factuur kan vooraf worden afgesproken.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Vervoer naar de huisarts, kliniek, ziekenhuis of een andere zorglocatie. Bespreek vooraf extra instaptijd, begeleiding en eventuele hulpmiddelen.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Uw taxi in Oldenzaal, van voordeur tot bestemming",
+  "intro": "Taxi TCO verzorgt vervoer van en naar Oldenzaal, de omliggende dorpen en bestemmingen verder in Nederland. U kunt een enkele rit of een retour aanvragen, voor uzelf, uw familie of een groep. Ook voor ritten over de Duitse grens kunt u vooraf een prijsindicatie opvragen. Wij hechten waarde aan persoonlijke service, verzorgde voertuigen en duidelijke afspraken over de ophaaltijd.",
+  "image": "oldenzaal.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "De Groote Markt"
+        },
+        {
+          "label": "Trein",
+          "text": "station Oldenzaal"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "Het Hulsbeek"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Oldenzaal",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Oldenzaal",
+      "paragraphs": [
+        "Woont u in de binnenstad, De Thij of Zuid-Berghuizen? Geef uw volledige adres door. Ook voor een aansluiting op de trein vanaf station Oldenzaal kunt u een rit reserveren. Plan voldoende tijd tussen de beoogde aankomst op het station en het vertrek van uw trein."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Voor familiebezoek, een avond uit of een evenement rond Het Hulsbeek kunt u van deur tot deur vervoer aanvragen. Reist u met vijf tot acht personen, kies dan bij de aanvraag een taxibus en vermeld hoeveel bagage er meegaat."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "Bereken bovenaan de pagina een prijsindicatie op basis van uw route en voertuig. Voeg eventuele tussenstops meteen toe, zodat de extra afstand en reistijd worden meegenomen. De rit is definitief zodra Taxi TCO uw aanvraag heeft bevestigd."
+      ]
+    }
+  ],
+  "extra": [],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij station Oldenzaal?",
+      "answer": "Ja, u kunt vervoer vanaf station Oldenzaal aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Uitzicht over Oldenzaal",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "De Lutte",
+    "Losser",
+    "Denekamp"
+  ]
+}

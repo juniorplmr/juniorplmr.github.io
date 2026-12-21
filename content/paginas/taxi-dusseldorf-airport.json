@@ -1,0 +1,156 @@
+{
+  "slug": "taxi-dusseldorf-airport",
+  "name": "Düsseldorf Airport",
+  "kind": "airport",
+  "volgorde": 14,
+  "seo_title": "Taxi Düsseldorf Airport | Taxi TCO",
+  "seo_description": "Geef Düsseldorf Airport en code DUS op uw aanvraag door. Als meerdere mensen aparte vluchten nemen, helpt het om eerst de vroegste benodigde aankomsttijd bij de terminal te bepalen.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Düsseldorf Airport",
+  "h1_subtitle": "",
+  "hero_text": "Privé luchthavenvervoer van Nederland naar Düsseldorf Airport en retour. Vraag uw taxi aan vanuit Oldenzaal, Enschede, Hengelo of een andere plaats in Twente.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Straat, huisnummer en plaats",
+  "booking_destination": "Düsseldorf Airport (DUS), Duitsland",
+  "headline": "Uw luchthavenrit naar DUS",
+  "intro": "Een taxi naar Düsseldorf Airport (DUS) is geschikt voor vakantiegangers, zakelijke reizigers en gezinnen met bagage. Wij halen u op aan huis, bij uw hotel of kantoor en brengen u naar de afgesproken vertrekhal. Ook vervoer voor een vroege vlucht, een late landing of een retourrit kan vooraf worden gepland. Zo hoeft u zelf geen parkeerplek bij de luchthaven te zoeken.",
+  "image": "airport.webp",
+  "checklists": [
+    {
+      "heading": "Heen naar DUS",
+      "items": [
+        {
+          "label": "Ophaaladres",
+          "text": "Straat, huisnummer en eventuele tussenstops"
+        },
+        {
+          "label": "Vertrekhal",
+          "text": "Düsseldorf Airport · DUS"
+        },
+        {
+          "label": "Timing",
+          "text": "Gewenste aankomsttijd bij de vertrekhal"
+        }
+      ]
+    },
+    {
+      "heading": "Terug vanaf DUS",
+      "items": [
+        {
+          "label": "Vlucht",
+          "text": "Vluchtnummer en geplande landingstijd"
+        },
+        {
+          "label": "Ophaalpunt",
+          "text": "Spreek na het ophalen van uw bagage een uitgang af"
+        },
+        {
+          "label": "Naar huis",
+          "text": "Geef het afleveradres en eventuele extra stops door"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Samen naar de luchthaven",
+      "paragraphs": [
+        "Als meerdere personen vanaf DUS vliegen, stem de gezamenlijke vertrektijd af op de eerste vlucht. Houd rekening met de door de luchtvaartmaatschappij aanbevolen aankomsttijd."
+      ]
+    },
+    {
+      "heading": "Extra bagage",
+      "paragraphs": [
+        "Meld hoeveel gewone koffers, handbagage en grotere voorwerpen meegaan. Voor vijf tot acht reizigers kunt u een taxibus aanvragen; ook de beschikbare bagageruimte moet voldoende zijn."
+      ]
+    },
+    {
+      "heading": "Ophalen bij DUS",
+      "paragraphs": [
+        "Na uw terugvlucht bespreekt u het ophaalpunt bij Düsseldorf Airport. Geef uw vluchtnummer, aankomstdatum en Nederlandse eindadres vooraf door, en neem bij een wijziging contact op."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Samen reizen terwijl tickets verschillen",
+      "text": "Düsseldorf Airport (DUS) en Airport Weeze (NRN) zijn verschillende luchthavens. Controleer de code op uw ticket. Bij verschillende vluchten in uw reisgezelschap kan een aparte taxi soms beter aansluiten op de individuele reistijden."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Waar stap ik in bij DUS?",
+      "answer": "Geef uw vluchtnummer, aankomstdatum en mobiele nummer door bij het aanvragen van de terugrit. Na de landing en het ophalen van uw bagage spreekt u met Taxi TCO een herkenbaar ophaalpunt bij de luchthaven af. Neem bij vertraging zo snel mogelijk contact op."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxi bij een luchthaventerminal",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Oldenzaal",
+    "Hengelo",
+    "Enschede"
+  ]
+}

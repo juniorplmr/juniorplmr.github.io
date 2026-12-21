@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-weerselo",
+  "name": "Weerselo",
+  "kind": "place",
+  "volgorde": 4,
+  "seo_title": "Taxi Weerselo | Taxi TCO",
+  "seo_description": "Vraag uw taxi in Weerselo aan voor een bezoek aan Het Stift, een rit naar Hengelo of vervoer naar uw vakantieadres.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Weerselo",
+  "h1_subtitle": "",
+  "hero_text": "Taxi TCO verzorgt vervoer van en naar Weerselo voor afspraken, familiebezoek, treinreizen en luchthavenvervoer. Reserveer vooraf voor zekerheid over de planning.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Weerselo",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Voor ritten tussen Weerselo en omliggende plaatsen, een bezoek aan Het Stift of een trein vanaf station Hengelo of Oldenzaal.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Vanaf uw huis of vakantieadres rechtstreeks naar Schiphol, Düsseldorf of FMO. Ook vroeg in de ochtend of voor een late terugvlucht op reservering.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Regel vervoer voor een bedrijfsbezoek, een evenement of gasten naar een hotel of kantoor in Hengelo, Oldenzaal en de regio.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Vraag rustig vervoer naar een zorgverlener of ziekenhuis aan. Geef aan wanneer extra hulp of tijd bij het instappen gewenst is.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Van Weerselo naar station, stad of afspraak",
+  "intro": "Van het dorp of buitengebied van Weerselo naar Oldenzaal, Hengelo, Borne of verder weg: geef uw gewenste route door en ontvang een prijsindicatie. Ook voor vervoer rond een bruiloft, een bijeenkomst bij Het Stift of een vroege vlucht kunt u contact opnemen. Voor langere ritten of vervoer met een taxibus stemmen wij de beschikbaarheid vooraf af.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "de dorpskern van Weerselo"
+        },
+        {
+          "label": "Trein",
+          "text": "station Hengelo"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "Het Stift"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Weerselo",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Weerselo",
+      "paragraphs": [
+        "Woont u in het buitengebied van Weerselo, vermeld dan het volledige adres en zo nodig een korte routeaanwijzing. Voor het halen van een trein in Hengelo of Oldenzaal bespreken we de gewenste aankomsttijd en het vertrek vanaf uw woning."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Heeft u een feest of bijeenkomst bij Het Stift? U kunt vooraf vervoer voor uw gezelschap aanvragen. Bij verschillende eindadressen helpt het om tussenstops of afzonderlijke ritten vooraf vast te leggen."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "De boekingsmodule geeft een ritprijsindicatie op basis van afstand, reistijd en auto of taxibus. Bij een retour vanaf een ander adres kunt u ook beide trajecten afzonderlijk afspreken."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Vervoer voor gasten die buiten Weerselo logeren",
+      "text": "Voor gasten die buiten Weerselo logeren, kan een taxi na een feest of een diner worden ingepland. Geef de verblijfplaatsen en het aantal passagiers door. Bij een rit met meerdere stops is het prettig als één persoon de boeking coördineert."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij station Hengelo?",
+      "answer": "Ja, u kunt vervoer vanaf station Hengelo aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Oldenzaal",
+    "Borne",
+    "Hengelo"
+  ]
+}

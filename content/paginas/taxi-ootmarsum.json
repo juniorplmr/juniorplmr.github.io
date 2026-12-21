@@ -1,0 +1,192 @@
+{
+  "slug": "taxi-ootmarsum",
+  "name": "Ootmarsum",
+  "kind": "place",
+  "volgorde": 3,
+  "seo_title": "Taxi Ootmarsum | Taxi TCO",
+  "seo_description": "Plan uw taxi voor een galeriebezoek, een verblijf in Ootmarsum of een aansluiting op de trein in Oldenzaal.",
+  "hero_label": "Taxi TCO",
+  "h1": "Taxi Ootmarsum",
+  "h1_subtitle": "",
+  "hero_text": "Taxi nodig in Ootmarsum? Vraag vervoer aan naar uw hotel, woonadres, station of bestemming elders in Twente. Ook luchthavenritten kunt u vooraf regelen.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Adres in Ootmarsum",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "diensten_label": "Onze taxidiensten",
+  "diensten_heading": "Een taxi voor iedere rit",
+  "dienstkaarten": [
+    {
+      "key": "personenvervoer",
+      "heading": "Personenvervoer",
+      "text": "Van uw hotel of woning naar de Markt, een restaurant, museum of station Oldenzaal. Een terugrit na uw bezoek kan vooraf worden afgesproken.",
+      "button": "Vraag een rit aan",
+      "href": "#boeken",
+      "image": "taxi.webp"
+    },
+    {
+      "key": "luchthavenvervoer",
+      "heading": "Luchthavenvervoer",
+      "text": "Reis vanuit uw verblijf in Ootmarsum naar FMO, Düsseldorf of Schiphol. Meld het aantal koffers zodat het passende voertuig kan worden gekozen.",
+      "button": "Bekijk luchthavens",
+      "href": "/luchthavenvervoer-oldenzaal/",
+      "image": "airport.webp"
+    },
+    {
+      "key": "zakelijk_vervoer",
+      "heading": "Zakelijk vervoer",
+      "text": "Voor zakelijke gasten die buiten Ootmarsum overnachten of naar een bijeenkomst moeten, kunt u vooraf vervoer regelen van en naar het afgesproken adres.",
+      "button": "Bekijk zakelijk vervoer",
+      "href": "/zakelijk-vervoer/",
+      "image": "business.webp"
+    },
+    {
+      "key": "zorgvervoer",
+      "heading": "Zorgvervoer",
+      "text": "Een rit naar een zorgafspraak in Oldenzaal, Almelo of een andere plaats kan vooraf worden aangevraagd, ook als iemand met u meereist.",
+      "button": "Bekijk zorgvervoer",
+      "href": "/zorgvervoer/",
+      "image": "zorg.webp"
+    }
+  ],
+  "headline": "Een taxi voor uw bezoek aan Ootmarsum",
+  "intro": "Ootmarsum trekt bezoekers voor kunst, cultuur en een verblijf in de omgeving. Taxi TCO verzorgt vervoer voor inwoners en bezoekers, bijvoorbeeld vanaf een station in Oldenzaal, naar een accommodatie in Ootmarsum of naar een afspraak buiten het dorp. Bespreek vooraf de beschikbaarheid, zeker wanneer u op een drukke dag of laat in de avond wilt reizen.",
+  "image": "taxi.webp",
+  "checklists": [
+    {
+      "heading": "Waar wilt u naartoe?",
+      "items": [
+        {
+          "label": "Centrum",
+          "text": "de Markt"
+        },
+        {
+          "label": "Trein",
+          "text": "station Oldenzaal"
+        },
+        {
+          "label": "Uitstapje",
+          "text": "Openluchtmuseum Ootmarsum"
+        }
+      ]
+    },
+    {
+      "heading": "Taxi aanvragen in Ootmarsum",
+      "items": [
+        {
+          "label": "Adressen",
+          "text": "Geef het ophaal- en afleveradres door"
+        },
+        {
+          "label": "Planning",
+          "text": "Kies datum, tijd en eventueel een retour"
+        },
+        {
+          "label": "Gezelschap",
+          "text": "Vermeld het aantal reizigers en extra bagage"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Ophaalpunt in Ootmarsum",
+      "paragraphs": [
+        "Komt u met de trein naar Twente voor een bezoek aan Ootmarsum? Geef uw aankomststation en treinplanning door. Wij kunnen vooraf met u bespreken waar u wordt opgehaald en bij welke accommodatie u wilt worden afgezet."
+      ]
+    },
+    {
+      "heading": "Op pad in de omgeving",
+      "paragraphs": [
+        "Voor een bezoek aan het Openluchtmuseum, galerieën of een familiebijeenkomst kunt u vervoer combineren met een vooraf aangevraagde terugrit. Reist u met meerdere personen, meld dan ook grote tassen of andere bagage."
+      ]
+    },
+    {
+      "heading": "Uw rit verder plannen",
+      "paragraphs": [
+        "De prijs hangt samen met de route, reistijd en het gekozen voertuig. Gebruik het formulier of neem contact op als u meerdere adressen in Dinkelland wilt combineren. Bij bevestiging maken wij duidelijke afspraken over uw rit."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Van een galerie naar uw dineradres",
+      "text": "Bezoekt u Ootmarsum met vrienden of ontvangt u gasten in een vakantieverblijf? Regel vervoer vanaf het station of een restaurant vooruit. Ook wanneer heen- en terugreis verschillende adressen hebben, kunt u beide ritten apart aanvragen."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Kan ik worden opgehaald bij station Oldenzaal?",
+      "answer": "Ja, u kunt vervoer vanaf station Oldenzaal aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Taxibord op het dak van een taxi",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Weerselo",
+    "Denekamp",
+    "Oldenzaal"
+  ]
+}

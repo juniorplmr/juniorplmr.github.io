@@ -1,0 +1,168 @@
+{
+  "slug": "zakelijk-vervoer",
+  "name": "Zakelijk vervoer",
+  "kind": "service",
+  "volgorde": 22,
+  "seo_title": "Zakelijk vervoer | Taxi TCO",
+  "seo_description": "Regel zakelijk taxivervoer vanuit Oldenzaal en Twente voor medewerkers, klanten, gasten en bijeenkomsten.",
+  "hero_label": "Taxi TCO",
+  "h1": "Zakelijk vervoer",
+  "h1_subtitle": "",
+  "hero_text": "Representatief vervoer voor bedrijven, medewerkers, klanten en zakelijke gasten. Taxi TCO verzorgt ritten naar afspraken, stations, hotels en luchthavens in Twente en daarbuiten.",
+  "hero_points": [
+    "Van deur tot deur",
+    "Ook voor groepen"
+  ],
+  "hero_button": "Reserveer uw taxi",
+  "booking_pickup": "Straat, huisnummer en plaats",
+  "booking_destination": "Straat, huisnummer en plaats",
+  "headline": "Taxi voor afspraken, gasten en teams",
+  "intro": "Zakelijk taxivervoer vraagt om duidelijke afspraken. Of u zelf naar een vergadering moet of vervoer organiseert voor een bezoeker aan uw bedrijf, Taxi TCO stemt de rit af op de gewenste tijd en bestemming. Bespreek ook terugkerende ritten of vervoer voor een groep. Een factuur of andere betalingsafspraken kunnen vooraf met ons worden afgestemd.",
+  "image": "business.webp",
+  "checklists": [
+    {
+      "heading": "Uw rit voorbereiden",
+      "items": [
+        {
+          "label": "Vertrek",
+          "text": "Ophaaladres en gewenste vertrektijd"
+        },
+        {
+          "label": "Aankomst",
+          "text": "Bestemming en zo nodig de juiste ingang"
+        },
+        {
+          "label": "Reizigers",
+          "text": "Aantal personen en ruimte voor bagage of hulpmiddelen"
+        }
+      ]
+    },
+    {
+      "heading": "Ook vervoer terug?",
+      "items": [
+        {
+          "label": "Enkele rit",
+          "text": "Kies één traject met een eigen ophaaltijd"
+        },
+        {
+          "label": "Retour",
+          "text": "Geef beide datums en tijden op"
+        },
+        {
+          "label": "Wijzigingen",
+          "text": "Neem contact op zodra uw planning verandert"
+        }
+      ]
+    }
+  ],
+  "tips_heading": "Handig voor uw rit",
+  "body": [
+    {
+      "heading": "Bezoek ontvangen in Twente",
+      "paragraphs": [
+        "Ontvangt u een gast die met de trein in Hengelo of Oldenzaal aankomt? U kunt het vervoer naar uw kantoor, hotel of vergadering vooraf aanvragen. Vermeld de receptie of ingang waar de gast moet zijn."
+      ]
+    },
+    {
+      "heading": "Een rit voor een terugkerende afspraak",
+      "paragraphs": [
+        "Regelt uw organisatie vaker vervoer voor medewerkers, bijvoorbeeld bij een tijdelijke werklocatie? Stuur de gewenste dagen, tijden en trajecten door, zodat wij de planning en beschikbaarheid kunnen bespreken."
+      ]
+    },
+    {
+      "heading": "Van luchthaven naar uw bedrijf",
+      "paragraphs": [
+        "Wij verzorgen op aanvraag transfers tussen een luchthaven en een bedrijf of hotel voor zakelijke reizigers. Geef vluchtgegevens, hoteladressen en bagage vooraf door, ook als iemand uit het buitenland arriveert."
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "heading": "Een draaiboek voor ontvangst en vertrek",
+      "text": "Voor meerdere zakelijke bezoekers is het handig een planning per reiziger of groep aan te leveren. Geef de ophaaltijden, contactpersoon en opvolgende bestemmingen door. Bespreek vooraf wie de ritten bevestigt."
+    },
+    {
+      "heading": "Van een afspraak in Oldenzaal naar een overnachting",
+      "text": "Bij een meerdaagse training of congres kunt u vervoer tussen de vergaderlocatie, hotels en stations laten inplannen. Voor groepen kan een taxibus worden aangevraagd."
+    },
+    {
+      "heading": "Planning bij wisselende diensten",
+      "text": "Heeft uw organisatie wisselende werktijden? Bespreek wie wijzigingen doorgeeft en wanneer de ritten nodig zijn. Duidelijkheid over de planning helpt de chauffeurs het vervoer passend te organiseren."
+    },
+    {
+      "heading": "Vervoer voor een buitenlandse collega",
+      "text": "Voor internationale bezoekers kunt u vervoer over de grens afstemmen, bijvoorbeeld tussen een Nederlands kantoor en een luchthaven in Duitsland. Vermeld de volledige bestemmingsgegevens en een bereikbaar contactnummer."
+    }
+  ],
+  "ride_cta": {
+    "heading": "Enkele rit of retour?",
+    "text": "Kies uw rittype en geef de gewenste reistijden door.",
+    "button": "Plan uw taxi"
+  },
+  "faq_heading": "Veelgestelde vragen",
+  "faq": [
+    {
+      "question": "Hoe vraag ik zakelijk vervoer aan?",
+      "answer": "Gebruik het formulier bovenaan of bel ons om de route, ophaaltijd en eventuele bijzonderheden af te stemmen."
+    },
+    {
+      "question": "Kan ik meerdere adressen doorgeven?",
+      "answer": "Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie."
+    },
+    {
+      "question": "Wanneer staat mijn taxi vast?",
+      "answer": "Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast."
+    },
+    {
+      "question": "Kan ik een taxibus aanvragen?",
+      "answer": "Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door."
+    },
+    {
+      "question": "Hoe bespreek ik een rit op korte termijn?",
+      "answer": "Bel 06 450 450 25 voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen."
+    },
+    {
+      "question": "Hoe wordt de ritprijs berekend?",
+      "answer": "Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak."
+    }
+  ],
+  "faq_button": "Vraag uw taxi aan",
+  "side_heading": "Bekijk ook",
+  "contact": {
+    "heading": "Direct een rit bespreken?",
+    "text": "Geef uw ophaaladres, bestemming en gewenste tijd door."
+  },
+  "alt_tekst": {
+    "paginafoto": "Reiziger onderweg voor een zakelijke afspraak",
+    "logo": "Taxi TCO",
+    "personenvervoer": "Taxibord op het dak van een taxi",
+    "luchthavenvervoer": "Taxi bij een luchthaventerminal",
+    "zakelijk_vervoer": "Reiziger onderweg voor een zakelijke afspraak",
+    "zorgvervoer": "Taxi voor zorgvervoer",
+    "auto": "Mercedes E-Klasse",
+    "bus": "Mercedes taxibus"
+  },
+  "kortingen": [
+    {
+      "vanaf_km": 20,
+      "korting_pct": 15
+    },
+    {
+      "vanaf_km": 40,
+      "korting_pct": 25
+    },
+    {
+      "vanaf_km": 70,
+      "korting_pct": 35
+    },
+    {
+      "vanaf_km": 100,
+      "korting_pct": 50
+    }
+  ],
+  "nearby": [
+    "Oldenzaal",
+    "De Lutte",
+    "Hengelo"
+  ]
+}
