@@ -29,7 +29,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Voor een taxi in Oldenzaal en omgeving kunt u bij Taxi TCO terecht. Van een korte rit naar het station tot zakelijk vervoer en een privérit naar het vliegveld: wij stemmen het vervoer af op uw planning.",
+    "dienst_teksten": {
+      "personenvervoer": "Van een woonadres naar het centrum, station Oldenzaal, familiebezoek of een restaurant. Reserveer ook uw terugrit als u later weer naar huis wilt.",
+      "luchthavenvervoer": "Rechtstreeks vanuit Oldenzaal naar Schiphol, Düsseldorf, Eindhoven of Münster/Osnabrück. Geef uw vluchttijd, aantal reizigers en koffers op.",
+      "zakelijk_vervoer": "Taxivervoer voor medewerkers, klanten en gasten naar kantoren, hotels, vergaderingen en stations. Een factuur kan vooraf worden afgesproken.",
+      "zorgvervoer": "Vervoer naar de huisarts, kliniek, ziekenhuis of een andere zorglocatie. Bespreek vooraf extra instaptijd, begeleiding en eventuele hulpmiddelen."
+    }
   },
   "taxi-denekamp": {
     "seo_title": "Taxi Denekamp | Taxi TCO",
@@ -61,7 +68,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Zoekt u een taxi in Denekamp? Taxi TCO verzorgt ritten naar woonadressen, afspraken, stations, zorglocaties en luchthavens. Vraag eenvoudig vooraf uw ritprijs aan.",
+    "dienst_teksten": {
+      "personenvervoer": "Voor dagelijkse ritten, familiebezoek, uit eten in Denekamp of een aansluiting op de trein in Oldenzaal. Ook vervoer voor groepen is op aanvraag mogelijk.",
+      "luchthavenvervoer": "Plan uw transfer vanuit Denekamp naar FMO, Düsseldorf, Schiphol of Eindhoven. Vraag bij een retour ook vervoer vanaf het vliegveld terug naar Denekamp aan.",
+      "zakelijk_vervoer": "Laat een medewerker of zakelijke gast ophalen bij een kantoor, hotel of bijeenkomst in Dinkelland. Voor meerdere ritten kunnen afspraken vooraf worden afgestemd.",
+      "zorgvervoer": "Vervoer naar een medische afspraak in de regio, bijvoorbeeld in Oldenzaal of Enschede. Meld het wanneer u hulp bij het instappen of ruimte voor een hulpmiddel nodig heeft."
+    }
   },
   "taxi-losser": {
     "seo_title": "Taxi Losser | Taxi TCO",
@@ -93,7 +107,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxi TCO brengt u van en naar Losser voor persoonlijke afspraken, werk, zorgbezoeken en luchthavenritten. Vraag een rit aan met een duidelijke prijsindicatie.",
+    "dienst_teksten": {
+      "personenvervoer": "Van een adres in Losser naar een afspraak, station Enschede of familie in Overdinkel en Glane. Voor meerdere afleveradressen kunt u tussenstops toevoegen.",
+      "luchthavenvervoer": "Vertrekt u vanuit Losser vanaf Düsseldorf, Münster/Osnabrück of Schiphol? Reserveer vervoer van uw voordeur tot de vertrekhal en eventueel ook weer naar huis.",
+      "zakelijk_vervoer": "Comfortabel vervoer voor medewerkers en zakelijke bezoekers, bijvoorbeeld tussen een bedrijf in Losser en een hotel of vergadering in Enschede.",
+      "zorgvervoer": "Vraag vervoer aan naar de huisarts, het MST in Enschede of een andere zorglocatie. Extra instaptijd en een meereizende begeleider kunnen worden besproken."
+    }
   },
   "taxi-ootmarsum": {
     "seo_title": "Taxi Ootmarsum | Taxi TCO",
@@ -125,7 +146,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxi nodig in Ootmarsum? Vraag vervoer aan naar uw hotel, woonadres, station of bestemming elders in Twente. Ook luchthavenritten kunt u vooraf regelen.",
+    "dienst_teksten": {
+      "personenvervoer": "Van uw hotel of woning naar de Markt, een restaurant, museum of station Oldenzaal. Een terugrit na uw bezoek kan vooraf worden afgesproken.",
+      "luchthavenvervoer": "Reis vanuit uw verblijf in Ootmarsum naar FMO, Düsseldorf of Schiphol. Meld het aantal koffers zodat het passende voertuig kan worden gekozen.",
+      "zakelijk_vervoer": "Voor zakelijke gasten die buiten Ootmarsum overnachten of naar een bijeenkomst moeten, kunt u vooraf vervoer regelen van en naar het afgesproken adres.",
+      "zorgvervoer": "Een rit naar een zorgafspraak in Oldenzaal, Almelo of een andere plaats kan vooraf worden aangevraagd, ook als iemand met u meereist."
+    }
   },
   "taxi-weerselo": {
     "seo_title": "Taxi Weerselo | Taxi TCO",
@@ -157,7 +185,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxi TCO verzorgt vervoer van en naar Weerselo voor afspraken, familiebezoek, treinreizen en luchthavenvervoer. Reserveer vooraf voor zekerheid over de planning.",
+    "dienst_teksten": {
+      "personenvervoer": "Voor ritten tussen Weerselo en omliggende plaatsen, een bezoek aan Het Stift of een trein vanaf station Hengelo of Oldenzaal.",
+      "luchthavenvervoer": "Vanaf uw huis of vakantieadres rechtstreeks naar Schiphol, Düsseldorf of FMO. Ook vroeg in de ochtend of voor een late terugvlucht op reservering.",
+      "zakelijk_vervoer": "Regel vervoer voor een bedrijfsbezoek, een evenement of gasten naar een hotel of kantoor in Hengelo, Oldenzaal en de regio.",
+      "zorgvervoer": "Vraag rustig vervoer naar een zorgverlener of ziekenhuis aan. Geef aan wanneer extra hulp of tijd bij het instappen gewenst is."
+    }
   },
   "taxi-de-lutte": {
     "seo_title": "Taxi De Lutte | Taxi TCO",
@@ -189,7 +224,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxi TCO is gevestigd in De Lutte. Vraag comfortabel vervoer aan naar Oldenzaal, uw hotel, een station, een zorgafspraak of een bestemming over de grens.",
+    "dienst_teksten": {
+      "personenvervoer": "Vervoer vanaf uw woning of hotel naar station Oldenzaal, een restaurant, familie of een adres in Losser. Ook een vooraf geplande retourrit.",
+      "luchthavenvervoer": "Vanuit De Lutte naar Münster/Osnabrück Airport, Düsseldorf, Schiphol of Eindhoven, inclusief uw koffers en eventueel een terugrit.",
+      "zakelijk_vervoer": "Een taxi voor hotelgasten, medewerkers of zakelijke bezoekers die doorreizen van De Lutte naar een afspraak, station of luchthaven.",
+      "zorgvervoer": "Vervoer voor afspraken bij een huisarts, ziekenhuis of andere zorglocatie in de omgeving. Meld vooraf eventuele ondersteuning bij het instappen."
+    }
   },
   "taxi-bad-bentheim": {
     "seo_title": "Taxi Bad Bentheim | Taxi TCO",
@@ -221,7 +263,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Vervoer nodig tussen Bad Bentheim en Nederland? Taxi TCO verzorgt grensritten op afspraak, bijvoorbeeld vanaf het station naar Twente of vanuit Nederland naar uw hotel in Bad Bentheim.",
+    "dienst_teksten": {
+      "personenvervoer": "Van Bahnhof Bad Bentheim of een verblijf in de stad naar Nederland, en vanuit Twente naar Bad Bentheim. Vooraf reserveren is aan te raden.",
+      "luchthavenvervoer": "Vertrekt u vanuit Nederland via een Duitse luchthaven of reist u vanaf Bad Bentheim naar een Nederlandse luchthaven? Bespreek de route, vlucht en bagage vooraf.",
+      "zakelijk_vervoer": "Grensoverschrijdend vervoer voor bedrijven en gasten tussen Bad Bentheim en locaties in Nederland, zoals een kantoor of hotel in Oldenzaal.",
+      "zorgvervoer": "Gepland vervoer tussen Nederland en een zorglocatie of verblijf in Bad Bentheim. Geef bij de aanvraag eventuele begeleidings- en instapbehoeften door."
+    }
   },
   "taxi-gildehaus": {
     "seo_title": "Taxi Gildehaus | Taxi TCO",
@@ -253,7 +302,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxi TCO verzorgt grensritten tussen Gildehaus en Nederland. Vraag vooraf vervoer aan van of naar uw verblijf, woonadres of zakelijke bestemming.",
+    "dienst_teksten": {
+      "personenvervoer": "Van een adres of vakantieverblijf in Gildehaus naar Twente en vanuit Nederland naar Gildehaus. Meld ook eventuele tussenstops vooraf.",
+      "luchthavenvervoer": "Voor een rit tussen Gildehaus en een Nederlandse luchthaven of vanuit Nederland naar een Duitse luchthaven kunt u een prijsindicatie aanvragen.",
+      "zakelijk_vervoer": "Vervoer voor grensoverschrijdende afspraken tussen een bedrijf of hotel in Gildehaus en een Nederlandse bestemming.",
+      "zorgvervoer": "Bespreek vervoer tussen Gildehaus en een Nederlandse zorglocatie wanneer een geplande medische afspraak om taxivervoer vraagt."
+    }
   },
   "taxi-enschede": {
     "seo_title": "Taxi Enschede | Taxi TCO",
@@ -285,7 +341,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxi TCO verzorgt taxivervoer van en naar Enschede, waaronder station Enschede, Universiteit Twente, MST en zakelijke locaties. Reserveer vooraf uw rit.",
+    "dienst_teksten": {
+      "personenvervoer": "Voor vervoer naar station Enschede, de Oude Markt, het centrum, een woonwijk of De Grolsch Veste. Bespreek uw terugrit vooraf bij een druk evenement.",
+      "luchthavenvervoer": "Privé luchthavenvervoer van en naar Enschede voor vluchten vanaf Schiphol, Düsseldorf, FMO of Eindhoven. Geef uw vluchtgegevens door.",
+      "zakelijk_vervoer": "Zakelijk vervoer naar Kennispark, Universiteit Twente, kantoren, hotels en congreslocaties voor medewerkers en bezoekers.",
+      "zorgvervoer": "Vervoer naar het MST, een kliniek of andere zorglocatie. Meld de juiste ingang, gewenste aankomsttijd en eventuele ondersteuning bij het instappen."
+    }
   },
   "taxi-hengelo": {
     "seo_title": "Taxi Hengelo | Taxi TCO",
@@ -317,7 +380,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Van station Hengelo naar uw bedrijf, hotel, woonadres of luchthaven: Taxi TCO verzorgt taxivervoer in de regio op afspraak. Vraag een ritprijsindicatie aan.",
+    "dienst_teksten": {
+      "personenvervoer": "Voor een rit tussen station Hengelo, uw woonadres, een hotel of familie in een andere plaats. Ook een vooraf aangevraagde terugrit is mogelijk.",
+      "luchthavenvervoer": "Reis vanaf Hengelo naar Schiphol, Düsseldorf, Eindhoven of Münster/Osnabrück Airport zonder overstap met koffers.",
+      "zakelijk_vervoer": "Taxivervoer voor zakelijke gasten naar bedrijfslocaties, kantoren of bijeenkomsten rond Hengelo, inclusief vervoer vanaf het station.",
+      "zorgvervoer": "Een taxi naar een zorgafspraak in Hengelo, Enschede of elders in de regio. Geef extra instaptijd of een eventuele begeleider vooraf door."
+    }
   },
   "taxi-almelo": {
     "seo_title": "Taxi Almelo | Taxi TCO",
@@ -349,7 +419,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Vraag een taxi aan van en naar Almelo voor vervoer naar het station, ziekenhuis, zakelijke afspraken of een vlucht. Wij stemmen de beschikbaarheid vooraf met u af.",
+    "dienst_teksten": {
+      "personenvervoer": "Voor een afspraak in Almelo, vervoer vanaf station Almelo of een rit van en naar Hengelo, Borne en Oldenzaal. Vraag een retour aan als u op een bekend tijdstip terug wilt.",
+      "luchthavenvervoer": "Luchthavenvervoer vanuit Almelo naar Schiphol, Düsseldorf, Eindhoven en andere vliegvelden op afspraak. Uw vertrek wordt afgestemd op vlucht en route.",
+      "zakelijk_vervoer": "Vervoer voor medewerkers en bezoekers naar een bedrijfslocatie in Almelo of een afspraak buiten de stad. Een factuur kan in overleg worden geregeld.",
+      "zorgvervoer": "Vraag vervoer aan naar een afspraak bij ZGT of een andere zorglocatie. Vermeld vooraf welke ingang u nodig heeft en of iemand u begeleidt."
+    }
   },
   "taxi-borne": {
     "seo_title": "Taxi Borne | Taxi TCO",
@@ -381,7 +458,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxi nodig van of naar Borne? Vraag vervoer aan naar station Borne, Hengelo, een afspraak in de omgeving of een luchthaven.",
+    "dienst_teksten": {
+      "personenvervoer": "Van Oud Borne of een woonadres naar een station, familiebezoek, restaurant of een bestemming in Hengelo of Almelo.",
+      "luchthavenvervoer": "Voor een vroege vlucht of late landing kunt u vanuit Borne vooraf vervoer aanvragen naar Schiphol, Düsseldorf, FMO of Eindhoven.",
+      "zakelijk_vervoer": "Regel een taxi voor een medewerker of gast naar een kantoor, hotel of vergadering in Borne, Hengelo of elders in Twente.",
+      "zorgvervoer": "Voor vervoer naar een zorgafspraak in Borne, Hengelo of Almelo kunt u vooraf eventuele ondersteuning en de juiste ingang doorgeven."
+    }
   },
   "taxi-nordhorn": {
     "seo_title": "Taxi Nordhorn | Taxi TCO",
@@ -413,7 +497,14 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Grensvervoer nodig tussen Nordhorn en Nederland? Taxi TCO helpt u met ritten naar Denekamp, Oldenzaal en andere Nederlandse bestemmingen op afspraak.",
+    "dienst_teksten": {
+      "personenvervoer": "Vanuit Denekamp, Oldenzaal of een andere Nederlandse plaats naar een adres in Nordhorn, en voor de terugweg vanuit Duitsland naar Nederland.",
+      "luchthavenvervoer": "Voor vervoer tussen Nordhorn en een luchthaven in Nederland of vanuit Nederland naar een Duitse luchthaven kunt u de reisgegevens vooraf bespreken.",
+      "zakelijk_vervoer": "Grensritten voor zakelijke gasten en medewerkers tussen Nordhorn en Nederlandse bedrijfslocaties, vergaderingen en hotels.",
+      "zorgvervoer": "Geplande grensritten naar een zorglocatie tussen Nederland en Nordhorn. Bespreek vooraf de gewenste aankomsttijd en eventuele hulpmiddelen."
+    }
   },
   "taxi-munster-osnabruck-fmo-airport": {
     "seo_title": "Taxi Münster/Osnabrück Airport | Taxi TCO",
@@ -444,6 +535,27 @@
       {
         "vanaf_km": 100,
         "korting_pct": 50
+      }
+    ],
+    "hero_text": "Reserveer uw taxi naar Münster/Osnabrück Airport vanuit Twente. Wij verzorgen de heenrit naar FMO en vervoer vanaf de luchthaven terug naar Nederland.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Vertrekt uw gezelschap vanuit meerdere dorpen in Twente? Geef de ophaaladressen en de gewenste aankomsttijd bij FMO door. Bij een vroege vlucht is het verstandig de rit van tevoren te bevestigen."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Voor een weekendtrip met kleine tassen kan een personenauto volstaan; bij vijf tot acht personen of veel koffers bespreekt u vooraf of een taxibus geschikt is."
+        ]
+      },
+      {
+        "heading": "Ophalen bij FMO",
+        "paragraphs": [
+          "Geef bij aankomst op FMO het vluchtnummer en de geplande landing door. Na het ophalen van de bagage spreekt u met Taxi TCO een herkenbaar ophaalpunt af voor de rit naar Nederland."
+        ]
       }
     ]
   },
@@ -477,6 +589,27 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
+    ],
+    "hero_text": "Privé luchthavenvervoer van Nederland naar Düsseldorf Airport en retour. Vraag uw taxi aan vanuit Oldenzaal, Enschede, Hengelo of een andere plaats in Twente.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Als meerdere personen vanaf DUS vliegen, stem de gezamenlijke vertrektijd af op de eerste vlucht. Houd rekening met de door de luchtvaartmaatschappij aanbevolen aankomsttijd."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Meld hoeveel gewone koffers, handbagage en grotere voorwerpen meegaan. Voor vijf tot acht reizigers kunt u een taxibus aanvragen; ook de beschikbare bagageruimte moet voldoende zijn."
+        ]
+      },
+      {
+        "heading": "Ophalen bij DUS",
+        "paragraphs": [
+          "Na uw terugvlucht bespreekt u het ophaalpunt bij Düsseldorf Airport. Geef uw vluchtnummer, aankomstdatum en Nederlandse eindadres vooraf door, en neem bij een wijziging contact op."
+        ]
+      }
     ]
   },
   "taxi-keulen-airport": {
@@ -508,6 +641,27 @@
       {
         "vanaf_km": 100,
         "korting_pct": 50
+      }
+    ],
+    "hero_text": "Vraag een taxi naar Keulen Bonn Airport aan voor uw vlucht vanuit Nederland. Ook een terugrit vanaf CGN naar Twente kunt u vooraf bespreken.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Voor deze langere grensrit is het verstandig de gewenste aankomsttijd ruim vooraf door te geven. Meld als u een vroege vlucht heeft of vanuit verschillende Nederlandse adressen wordt opgehaald."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Reist u met meerdere koffers, sportbagage of een klein gezelschap, geef de afmetingen en het aantal stuks door zodat de beschikbare ruimte kan worden beoordeeld."
+        ]
+      },
+      {
+        "heading": "Ophalen bij CGN",
+        "paragraphs": [
+          "Geef voor ophalen bij CGN uw aankomstdatum, verwachte landingstijd en uiteindelijke bestemming in Nederland door. Spreek na de bagageband af waar u klaarstaat."
+        ]
       }
     ]
   },
@@ -541,6 +695,27 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
+    ],
+    "hero_text": "Reis rechtstreeks van Oldenzaal naar Schiphol. Reserveer vooraf uw airport taxi voor een vakantie, zakenreis of ophalen na een terugvlucht.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Vertrekt u vanuit meerdere wijken van Oldenzaal? Voeg alle ophaaladressen toe en geef door hoe laat u op Schiphol wilt zijn. Houd rekening met de door de luchtvaartmaatschappij geadviseerde check-in tijd."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Bij een gezinsvakantie kunnen koffers, kinderwagen en handbagage samen veel ruimte innemen. Geef vooraf aan hoeveel reizigers en bagagestukken mee moeten."
+        ]
+      },
+      {
+        "heading": "Ophalen bij AMS",
+        "paragraphs": [
+          "Komt u terug op Schiphol? Geef vooraf het vluchtnummer, de verwachte landing en uw afleveradres in Oldenzaal door. Neem na aankomst contact op om het afgesproken ophaalpunt te bevestigen."
+        ]
+      }
     ]
   },
   "taxi-rotterdam-airport": {
@@ -572,6 +747,27 @@
       {
         "vanaf_km": 100,
         "korting_pct": 50
+      }
+    ],
+    "hero_text": "Voor een vlucht vanaf Rotterdam The Hague Airport kunt u vanuit Twente een privérit aanvragen. Plan ook uw terugvervoer vooraf indien gewenst.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Laat weten hoe laat u bij de luchthaven moet zijn, vooral wanneer een zakelijke afspraak of vroege vlucht uw planning bepaalt. Geef een eventuele extra stop in Rotterdam vooraf door."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Kies de auto of taxibus op basis van het aantal reizigers. Meld grote bagagestukken of meerdere koffers bij de aanvraag zodat wij de ruimte kunnen beoordelen."
+        ]
+      },
+      {
+        "heading": "Ophalen bij RTM",
+        "paragraphs": [
+          "Voor de rit terug naar Twente geeft u uw vluchtnummer en geplande aankomst op RTM door. Spreek een ontmoetingsplek af zodra u uw bagage heeft ontvangen."
+        ]
       }
     ]
   },
@@ -605,6 +801,27 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
+    ],
+    "hero_text": "Plan uw taxi naar Eindhoven Airport vanuit Oldenzaal of omgeving. Taxi TCO verzorgt luchthavenvervoer op reservering, ook voor de terugweg.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Reist u met een groep vanaf hetzelfde vliegveld maar verschillende vluchten, stem uw aankomst af op het vroegste gewenste tijdstip. U kunt zo nodig aparte ritten aanvragen."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Voor meerdere koffers of een groter gezelschap kunt u bij de aanvraag een taxibus kiezen. Meld bijzondere bagage zodat wij kunnen bevestigen of die past."
+        ]
+      },
+      {
+        "heading": "Ophalen bij EIN",
+        "paragraphs": [
+          "Bij terugkomst op EIN kunt u vooraf een taxirit naar Oldenzaal of een ander adres in Twente aanvragen. Geef uw vluchtgegevens door en bespreek het ontmoetingspunt na de bagageband."
+        ]
+      }
     ]
   },
   "taxi-frankfurt-airport": {
@@ -636,6 +853,27 @@
       {
         "vanaf_km": 100,
         "korting_pct": 50
+      }
+    ],
+    "hero_text": "Taxi nodig naar Frankfurt Airport vanuit Nederland? Vraag vooraf vervoer naar FRA of een terugrit naar Twente aan, met uw vluchtgegevens.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Frankfurt is een langere reis vanuit Twente. Geef uw check-in tijd en terminal vooraf door zodat we de benodigde vertrektijd kunnen bespreken. Reserveer tijdig voor de beschikbaarheid."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Intercontinentale vluchten gaan vaak samen met grote koffers. Geef het aantal passagiers en alle bijzondere bagage op. Wij bekijken welk voertuig bij het gezelschap past."
+        ]
+      },
+      {
+        "heading": "Ophalen bij FRA",
+        "paragraphs": [
+          "Voor ophalen vanaf FRA is het belangrijk om naast het vluchtnummer ook de aankomstterminal en het Nederlandse afleveradres door te geven. Meld vertragingen zodra die bekend zijn."
+        ]
       }
     ]
   },
@@ -669,6 +907,27 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
+    ],
+    "hero_text": "Vraag vervoer van Nederland naar Airport Weeze (NRN) aan of reserveer de terugrit vanuit het Duitse vliegveld naar Twente.",
+    "body": [
+      {
+        "heading": "Samen naar de luchthaven",
+        "paragraphs": [
+          "Controleer of uw vlucht vanaf NRN vertrekt. Voor een vroege vlucht kunt u vooraf bespreken hoe laat iedereen in uw gezelschap klaar moet staan en welke stops onderweg nodig zijn."
+        ]
+      },
+      {
+        "heading": "Extra bagage",
+        "paragraphs": [
+          "Voor een korte vakantie heeft u mogelijk alleen handbagage, maar bij een gezinsreis kunnen extra koffers meetellen. Meld de bagage bij uw boekingsaanvraag."
+        ]
+      },
+      {
+        "heading": "Ophalen bij NRN",
+        "paragraphs": [
+          "Voor ophalen bij NRN geeft u de geplande aankomst, het vluchtnummer en de bestemming in Nederland door. Spreek samen een duidelijk ontmoetingspunt af."
+        ]
+      }
     ]
   },
   "luchthavenvervoer-oldenzaal": {
@@ -701,7 +960,8 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Comfortabel en rechtstreeks naar het vliegveld vanuit Oldenzaal en omgeving. Reserveer uw luchthavenrit naar Schiphol, Düsseldorf, FMO, Eindhoven en andere luchthavens, met eventueel vervoer terug."
   },
   "zakelijk-vervoer": {
     "seo_title": "Zakelijk vervoer | Taxi TCO",
@@ -733,7 +993,8 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Representatief vervoer voor bedrijven, medewerkers, klanten en zakelijke gasten. Taxi TCO verzorgt ritten naar afspraken, stations, hotels en luchthavens in Twente en daarbuiten."
   },
   "zorgvervoer": {
     "seo_title": "Zorgvervoer | Taxi TCO",
@@ -765,6 +1026,7 @@
         "vanaf_km": 100,
         "korting_pct": 50
       }
-    ]
+    ],
+    "hero_text": "Taxivervoer naar uw huisarts, ziekenhuis, kliniek of andere zorgafspraak. Bespreek vooraf uw ophaaltijd, eventuele begeleiding en benodigde ruimte."
   }
 }

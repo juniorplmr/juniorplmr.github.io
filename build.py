@@ -139,17 +139,18 @@ def ride_guide(page):
 def questions(p):
     n = p['name']
     first = (
-        (f'Waar stap ik in bij {p["code"]}?', f'Spreek na aankomst bij {n} een herkenbare uitgang of plek af. Deel vooraf uw vluchtnummer en het telefoonnummer waarop u bereikbaar bent.')
+        (f'Waar stap ik in bij {p["code"]}?', f'Geef uw vluchtnummer, aankomstdatum en mobiele nummer door bij het aanvragen van de terugrit. Na de landing en het ophalen van uw bagage spreekt u met Taxi TCO een herkenbaar ophaalpunt bij de luchthaven af. Neem bij vertraging zo snel mogelijk contact op.')
         if p['kind'] == 'airport' else
-        (f'Kan ik worden opgehaald bij {p["station"]}?', f'Vraag de rit vanaf {p["station"]} vooraf aan en vermeld de gewenste uitgang. Geef ook de bestemming, datum en het reizigersaantal mee.')
+        (f'Kan ik worden opgehaald bij {p["station"]}?', f'Ja, u kunt vervoer vanaf {p["station"]} aanvragen. Geef uw geplande treinaankomst, de uitgang, uw afleveradres en eventueel bagage door. De beschikbaarheid en ophaaltijd worden vooraf bevestigd.')
         if p['kind'] == 'place' else
         (f'Hoe vraag ik {n.lower()} aan?', 'Gebruik het formulier bovenaan of bel ons om de route, ophaaltijd en eventuele bijzonderheden af te stemmen.'))
     return [
         first,
-        ('Kan ik meerdere adressen doorgeven?', 'Ja. Voeg tussenstops toe in de volgorde waarin u ze wilt bezoeken. Geef bij elke plek het volledige adres en waar nodig de naam van de ingang.'),
-        ('Wanneer staat mijn taxi vast?', 'U verstuurt eerst een ritverzoek. Taxi TCO bevestigt daarna de beschikbaarheid en de gemaakte afspraken.'),
-        ('Kan ik een taxibus aanvragen?', 'Kies bij vijf tot acht passagiers de bus. Vermeld hoeveel koffers of andere grote spullen u meeneemt, zodat de laadruimte vooraf kan worden afgestemd.'),
-        ('Hoe bespreek ik een rit op korte termijn?', f'Bel {phone} en houd uw ophaaladres, bestemming en het aantal reizigers bij de hand. Dan kan Taxi TCO de mogelijkheden met u bespreken.'),
+        ('Kan ik meerdere adressen doorgeven?', 'Ja. Voeg de ophaal- en afleveradressen in de gewenste volgorde als tussenstops toe. Zo worden de extra afstand en reistijd meegenomen in de prijsindicatie.'),
+        ('Wanneer staat mijn taxi vast?', 'Na het versturen van uw aanvraag controleert Taxi TCO de beschikbaarheid. Pas zodra u een bevestiging van Taxi TCO ontvangt met de gemaakte afspraken, staat uw rit vast.'),
+        ('Kan ik een taxibus aanvragen?', 'Ja. Voor één tot vier personen kunt u een auto aanvragen en voor vijf tot acht personen een taxibus. Geef het aantal koffers of de afmetingen van grote bagagestukken vooraf door.'),
+        ('Hoe bespreek ik een rit op korte termijn?', f'Bel {phone} voor de actuele beschikbaarheid. Houd uw volledige ophaaladres, bestemming, gewenste tijd en aantal reizigers bij de hand. Wanneer een chauffeur eerst naar een andere plaats moet rijden, kan dit extra aanrijtijd betekenen.'),
+        ('Hoe wordt de ritprijs berekend?', 'Vul bovenaan uw ophaaladres, bestemming en eventuele tussenstops in en selecteer het voertuig. Het formulier geeft een prijsindicatie op basis van de afstand, reistijd en eventuele korting. Neem bij bijzondere ritten contact op voor een prijsafspraak.'),
     ]
 
 wa_svg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.1Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.3-.1-.5-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.4-2.9-.3-.5.3-.5.7-1.5.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.5-.7 1.7-1.3.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>'
@@ -222,8 +223,9 @@ def render(p):
         (path(services[1]), services[1]['image'], 'zakelijk_vervoer', 'Zakelijk vervoer', 'Plan vervoer voor medewerkers, klanten en zakelijke gasten.', 'Bekijk zakelijk vervoer'),
         (path(services[2]), services[2]['image'], 'zorgvervoer', 'Zorgvervoer', 'Bespreek vervoer naar uw afspraak en eventuele hulp bij het instappen.', 'Bekijk zorgvervoer'),
     ]
+    service_copy = p.get('dienst_teksten', {})
     service_cards = ''.join(
-        f'<a class="card" href="{href}"><img src="/assets/{escape(photo)}" alt="{escape(alt.get(key, ''))}" loading="lazy" width="400" height="240"><div><h3>{heading}</h3><p>{description}</p><b>{action} <span aria-hidden="true">→</span></b></div></a>'
+        f'<a class="card" href="{href}"><img src="/assets/{escape(photo)}" alt="{escape(alt.get(key, ''))}" loading="lazy" width="400" height="240"><div><h3>{heading}</h3><p>{escape(service_copy.get(key, description))}</p><b>{action} <span aria-hidden="true">→</span></b></div></a>'
         for href, photo, key, heading, description, action in offerings)
     schema = {'@context':'https://schema.org','@type':'TaxiService','name':'Taxi TCO',
               'url':canonical,'areaServed':n if p['kind']=='place' else 'Twente',
