@@ -84,3 +84,14 @@ for file in sorted((root / 'paginas').glob('*.html')):
     urls += '<url><loc>'+xml_escape(url)+'</loc></url>'
 (output/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls+'</urlset>')
 (output/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n')
+
+# Keep existing bookmarks working on GitHub Pages and Hostinger.
+legacy = output / 'luchthavenvervoer-oldenzaal'
+legacy.mkdir()
+(legacy / 'index.html').write_text(f'''<!doctype html>
+<html lang="nl"><head><meta charset="utf-8">
+<title>Luchthavenvervoer | Taxi TCO</title>
+<link rel="canonical" href="{escape(origin)}/luchthavenvervoer/">
+<meta http-equiv="refresh" content="0;url=/luchthavenvervoer/">
+</head><body><a href="/luchthavenvervoer/">Luchthavenvervoer</a></body></html>''', encoding='utf-8')
+(output / '.htaccess').write_text('RedirectMatch 301 ^/luchthavenvervoer-oldenzaal(?:/index[.]html|/)?$ /luchthavenvervoer/\n', encoding='utf-8')
