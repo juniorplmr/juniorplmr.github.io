@@ -268,7 +268,7 @@ footer { background: var(--navy); color: #fff; padding: 29px 0 60px; }
 @font-face { font-family: "TCO Roboto"; src: url("roboto-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "TCO Poppins"; src: url("poppins-latin.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "TCO Poppins"; src: url("poppins-latin-600.woff2") format("woff2"); font-weight: 600 800; font-display: swap; }
-.site-footer { background: #071e3c; font-family: "TCO Roboto", Roboto, Arial, sans-serif; }
+.site-footer { background: #1b1c1e; font-family: "TCO Roboto", Roboto, Arial, sans-serif; }
 .footer-grid .footer-wordmark { color: #fff; display: inline-block; font-size: 28px; font-weight: 700; line-height: 1.1; letter-spacing: 0; }
 .footer-wordmark span { color: #75c2ff; }
 .footer-brand p { max-width: 290px; margin-top: 16px; color: white; font-size: 14px; line-height: 1.55; }
