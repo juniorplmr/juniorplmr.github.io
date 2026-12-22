@@ -7,11 +7,11 @@
         function esc(str){
             if(typeof str !== 'string') return '';
             return str
-                .replaceAll('&','&amp;')
-                .replaceAll('<','&lt;')
-                .replaceAll('>','&gt;')
-                .replaceAll('"','&quot;')
-                .replaceAll("'","&#039;");
+                .replace(/&/g,'&amp;')
+                .replace(/</g,'&lt;')
+                .replace(/>/g,'&gt;')
+                .replace(/"/g,'&quot;')
+                .replace(/'/g,"&#039;");
         }
 
         function num(v){
@@ -106,7 +106,7 @@
                                     <label>Ophaaladres</label>
                                     <div class="tb-input-wrap">
                                         <span class="tb-ico">${icon('location')}</span>
-                                        <input type="text" id="taxi-booking-pickup" placeholder="Bijv. Station Oldenzaal, MST">
+                                        <input aria-label="Ophaaladres" type="text" id="taxi-booking-pickup" placeholder="Bijv. Station Oldenzaal, MST">
                                     </div>
                                     <div class="tb-error" id="taxi-booking-pickup-error"></div>
                                 </div>
@@ -119,7 +119,7 @@
                                     <label>Bestemming</label>
                                     <div class="tb-input-wrap">
                                         <span class="tb-ico">${icon('location')}</span>
-                                        <input type="text" id="taxi-booking-dropoff" placeholder="Bijv. Almelo, Enschede, Hengelo">
+                                        <input aria-label="Bestemming" type="text" id="taxi-booking-dropoff" placeholder="Bijv. Almelo, Enschede, Hengelo">
                                     </div>
                                     <div class="tb-error" id="taxi-booking-dropoff-error"></div>
                                 </div>
@@ -916,6 +916,13 @@
                 return;
             }
 
+            if (root.dataset.route === '1' && pickup.toLowerCase() === root.dataset.pickup.toLowerCase()) {
+                if (goNext) {
+                    root.querySelector('#taxi-booking-pickup-error').textContent = 'Vul uw straat en huisnummer of een precieze opstapplaats in ' + root.dataset.pickup + ' in.';
+                    els.pickup.focus();
+                }
+                return;
+            }
             if(!state.directionsService || !state.directionsRenderer){
                 if (goNext && validateStep1()) showStep(2);
                 return;
@@ -1262,6 +1269,13 @@
         bind();
         els.pickup.placeholder = root.dataset.pickup || 'Straat, huisnummer en plaats';
         els.dropoff.placeholder = root.dataset.dropoff || 'Straat, huisnummer en plaats';
+        if (root.dataset.route === '1') {
+            els.pickup.value = root.dataset.pickup;
+            els.dropoff.value = root.dataset.dropoff;
+            els.pickup.addEventListener('focus', () => {
+                if (els.pickup.value === root.dataset.pickup) els.pickup.select();
+            });
+        }
         if (config.mapsKey) {
             window.initTcoMap = function () {
                 document.dispatchEvent(new Event('tco:maps-ready'));

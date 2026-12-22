@@ -1,60 +1,25 @@
-# Taxi TCO
+# Taxi TCO • website met 54 pagina’s
 
-## Inhoud aanpassen
+Deze versie is gebaseerd op juniorplmr/juniorplmr.github.io, commit fa7287b. De homepage blijft Taxi Oldenzaal op /. De oude route Oldenzaal naar Schiphol blijft op /taxi-oldenzaal-schiphol/. De andere bestaande URL’s blijven ook behouden.
 
-Alle 24 pagina's hebben een eigen JSON-bestand in `content/paginas/`. Open bijvoorbeeld:
+## Bewerken via GitHub
 
-- `taxi-oldenzaal.json` voor de homepage.
-- `taxi-losser.json` voor Taxi Losser.
-- `taxi-dusseldorf-airport.json` voor Düsseldorf Airport.
-- `zakelijk-vervoer.json` voor zakelijk vervoer.
+Pak de GitHub-zip uit en plaats de inhoud aan de basis van de repository. Behoud de bestaande map .github met website.yml. De meegeleverde workflow is dezelfde. Maak voor publicatie een back-up. Upload geen Hostinger-bestanden in dezelfde repository. Oude JSON-bestanden in content/paginas worden niet meer ingelezen. Bewaar de drie bestanden voor reviews in content.
 
-In elk bestand staan alle pagina-inhoud en instellingen bij elkaar:
+Open in paginas het HTML-bestand van de pagina, bijvoorbeeld taxi-oldenzaal.html of taxi-losser-schiphol.html. Bovenaan staan title, description, canonical en og-tags. Werk voor sociale media ook og:title, og:description en og:image bij. Zoek naar paginatitel voor de H1 en naar class="lead" voor de inleiding. De verwijzing in img src en de alt-tekst staan bij de afbeelding. Nieuwe foto's komen in assets. Wijzig bij een route data-pickup en data-dropoff alleen als de route verandert. Laat bestandsnamen staan voor behoud van URL’s. Menu en footer staan in elk bestand. Een aanpassing voor de hele website vereist daar zoeken en vervangen over meerdere pagina’s.
 
-| Veld | Waar staat het op de pagina? |
-| --- | --- |
-| `h1`, `h1_subtitle`, `hero_text` | Grote kop en tekst in de eerste blauwe sectie |
-| `dienstkaarten` | Koppen, teksten, afbeeldingen en knoppen van de vier diensten (plaatspagina's) |
-| `headline`, `intro`, `image` | Introductiekop, tekst en foto onder de diensten of de eerste sectie |
-| `checklists` | Twee blokken met ritinformatie |
-| `body`, `extra` | Inhoud van de tekstblokken en uitklapbare secties |
-| `faq` | Veelgestelde vragen en antwoorden |
-| `ride_cta`, `contact` | Koppen en teksten van de oproepen om een rit aan te vragen |
-| `seo_title`, `seo_description` | SEO-titel en metabeschrijving |
-| `alt_tekst` | Alternatieve teksten voor afbeeldingen |
-| `kortingen` | Kortingsgrenzen en percentages voor deze pagina |
+De GitHub-workflow bouwt de website met python build.py en publiceert dist vanaf de standaardbranch. De dynamische Google-reviews blijven centraal. De canonical-URL’s en sitemap gaan uit van https://taxitco.nl. Voor een ander domein gebruik je python build.py --origin https://voorbeeld.nl en pas je de workflow daarop aan.
 
-Pas de gewenste tekst tussen de dubbele aanhalingstekens aan. Laat de JSON-structuur, komma's en veldnamen staan. Afbeeldingen horen in `assets/`. Verwijs naar de bestandsnaam in `image` of de betreffende dienstkaart. De velden `slug`, `kind` en `volgorde` bepalen de URL, het paginatype en de menuvolgorde.
+## Hostinger
 
-De gedeelde navigatie, footer en vormgeving komen uit `build.py` en `assets/site.css`. De algemene boekingsmodule staat in `assets/booking.js` en `assets/booking-config.js`. De reviews worden rechtstreeks vanuit Google geladen.
+Pak de afzonderlijke Hostinger-zip uit in de webroot van het domein. Controleer eerst of daar een andere website staat en maak een back-up. index.html, assets en sitemap.xml staan direct in public_html. Iedere subpagina staat in de eigen map als index.html. Als je voortaan via GitHub bouwt, wijzig de bron in paginas en gebruik de nieuwe inhoud van dist voor de volgende upload. Losse edits op Hostinger worden bij een nieuwe upload overschreven.
 
-## Bewerken op GitHub
+## Boeking
 
-1. Open je repository en ga naar **Code → content → paginas**.
-2. Open het JSON-bestand van de pagina die je wilt aanpassen en klik op het potlood.
-3. Pas de tekst of instellingen aan en klik op **Commit changes**. De website wordt automatisch opnieuw gebouwd en gepubliceerd. Volg de status op **Actions**.
+Tarieven, kortingsgrenzen, voertuigfoto’s en formulierteksten staan in assets/booking-config.js. De korting is 15% vanaf 20 km, 25% vanaf 40 km, 35% vanaf 70 km en 50% vanaf 100 km. De bestaande berekening verdubbelt de basisprijs voor een retour. De formulierlogica staat in assets/booking.js.
 
-Voor een nieuwe installatie moeten `build.py`, `content`, `assets` en `.github/workflows/website.yml` in de hoofdmap van de repository staan. Selecteer in **Settings → Pages** bij **Source** de optie **GitHub Actions**. Ga naar **Actions → Website publiceren → Run workflow** voor de eerste publicatie.
+Voor automatische adresaanvulling, afstanden, reistijden en bedragen is een werkende Google Maps-browsersleutel nodig. De GitHub-workflow gebruikt het bestaande geheim GOOGLE_MAPS_BROWSER_KEY indien ingesteld. Vul op Hostinger de instelling mapsKey in assets/booking-config.js in of bouw met de omgevingsvariabele. Beperk de browsersleutel tot de gebruikte domeinen en API’s. Zonder sleutel is een aanvraag mogelijk met de prijs op aanvraag. Verifieer na het instellen een echte route en controleer de reviewweergave. Een verzonden aanvraag vereist bevestiging van Taxi TCO.
 
-Bij `kortingen` is `vanaf_km` de afstandsgrens en `korting_pct` het percentage. Vanaf die afstand kan de korting worden toegepast. Als meerdere regels passen, gebruikt het formulier het hoogste passende percentage. Gebruik `"kortingen": []` voor een pagina zonder korting. Wijzigingen gelden per pagina.
+## Controle
 
-## Lokaal bouwen en uploaden naar Hostinger
-
-Draai `python3 build.py`. Plaats de inhoud van `dist/` op static hosting. Het buildscript gebruikt taxitco.nl voor canonieke URLs en de sitemap. Gebruik zo nodig `python3 build.py --origin https://voorbeeld.nl` voor een ander hoofddomein. Canonieke URLs van de uiteindelijke site moeten overeenkomen met de gekozen URL-structuur. Voor een overstap vanaf WordPress zijn redirects voor gewijzigde URLs nodig.
-
-## Boekingen
-
-Het bestaande formulier is omgezet van een WordPress-shortcode naar browsercode. Het ondersteunt enkele reizen, retouren, tussenstops, voertuigselectie, contactgegevens, samenvatting, WhatsApp, delen en e-mail via de eigen mailapp.
-
-Voor Google Maps-adressuggesties, routekaart en geautomatiseerde prijsindicatie vult u een openbare browsersleutel in bij `mapsKey` in `assets/booking-config.js`. Sta het betreffende domein toe in Google Cloud en activeer de Maps JavaScript, Places en Directions-diensten voor de gebruikte code. De sleutel uit de bijlage is niet overgenomen. Zonder Maps blijft het formulier bruikbaar en staat de prijs op aanvraag. Controleer vóór ingebruikname de kilometertarieven en kortingen. De kortingen zijn overgenomen uit de tariefconfiguratie in de bijlage.
-
-
-## Google-reviews
-
-De Place ID van Taxi TCO Oldenzaal staat bij `google_place_id` in `content/reviews-instellingen.json`. De homepage toont Google-reviews rechtstreeks via Maps JavaScript API en Places API (New). Deze API levert een selectie van reviews en het totale aantal recensies. Het Google Maps-logo opent de volledige reviewlijst.
-
-Ga in GitHub naar **Settings → Secrets and variables → Actions → New repository secret** en voeg `GOOGLE_MAPS_BROWSER_KEY` toe met de waarde van de Google Maps-browsersleutel. Sta Maps JavaScript API, Places API (New) en de andere API's voor het boekingsformulier toe bij de sleutelbeperkingen. Beperk de sleutel tot de website-adressen waar het formulier en de reviews verschijnen. Start daarna **Actions → Website publiceren → Run workflow**. De sleutel staat in de gebouwde website en is zichtbaar voor de browser. Voor lokaal bouwen of Hostinger kan dezelfde omgevingsvariabele worden meegegeven aan `python3 build.py`, of kan de bestaande instelling `mapsKey` in `assets/booking-config.js` worden gebruikt.
-
-Bij een ontbrekende sleutel of als de browser de reviews niet kan ophalen, toont de homepage de eerder opgeslagen reviews met de knop naar Google Maps.
-
-Zolang `GOOGLE_MAPS_BROWSER_KEY` in GitHub niet is ingesteld, probeert de workflow de opgeslagen set te verversen via de openbare Google-widget op de bestaande site.
+Alle 54 pagina’s hebben een eigen H1, titel, beschrijving, canonical en sitemapvermelding. De interne bestandslinks en ankers zijn gecontroleerd. De browsercontrole omvat de breedtes 320, 375, 768, 1024 en 1440 pixels, het mobiele menu en alle 22 routes tot het boekingsoverzicht met acht passagiers. De prijsformule is met 36 rekenvoorbeelden getest. Er zijn geen berichten verzonden. Externe diensten en live publicatie zijn niet getest.

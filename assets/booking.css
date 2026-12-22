@@ -17,7 +17,7 @@
             --tb-yellow:#ffd400;
             --tb-yellow-2:#d8dd19;
             --tb-error:#ff6464;
-            --tb-success:#48d37b;
+            --tb-success:#a0a0a0;
             width:100%;
             max-width:520px;
             margin:0 auto;
@@ -731,14 +731,14 @@
         #taxi-booking{
             --tb-bg:#ffffff;
             --tb-card:#ffffff;
-            --tb-card-2:#f8fafc;
-            --tb-border:#d9e1ec;
-            --tb-text:#1f2937;
-            --tb-muted:#6b7280;
-            --tb-yellow:#0b2e59;      /* hoofdaccent: donkerblauw */
-            --tb-yellow-2:#082447;    /* donkerblauwe hover/gradient */
+            --tb-card-2:#fafafa;
+            --tb-border:#e0e0e0;
+            --tb-text:#282828;
+            --tb-muted:#717171;
+            --tb-yellow:#1c1c1c;      /* hoofdaccent: donkerblauw */
+            --tb-yellow-2:#161616;    /* donkerblauwe hover/gradient */
             --tb-error:#dc2626;
-            --tb-success:#0b2e59;
+            --tb-success:#1c1c1c;
             color:var(--tb-text) !important;
         }
 
@@ -754,7 +754,7 @@
         }
 
         #taxi-booking .tb-top{
-            border-bottom:1px solid #edf1f7 !important;
+            border-bottom:1px solid #f0f0f0 !important;
         }
 
         /* icoon bovenaan verbergen wanneer er nog cache/oude HTML geladen wordt */
@@ -811,7 +811,7 @@
 
         #taxi-booking .tb-progress-item.active,
         #taxi-booking .tb-trip-option input:checked + label{
-            background:#eaf2ff !important;
+            background:#f1f1f1 !important;
             border-color:var(--tb-yellow) !important;
             color:var(--tb-yellow) !important;
         }
@@ -829,7 +829,7 @@
 
         #taxi-booking input::placeholder,
         #taxi-booking textarea::placeholder{
-            color:#7b8495 !important;
+            color:#838383 !important;
         }
 
         #taxi-booking input:focus,
@@ -848,12 +848,12 @@
         }
 
         #taxi-booking .tb-counter{
-            background:#f8fafc !important;
+            background:#fafafa !important;
             border-color:var(--tb-border) !important;
         }
 
         #taxi-booking .tb-counter button{
-            background:#eaf2ff !important;
+            background:#f1f1f1 !important;
             color:var(--tb-yellow) !important;
         }
 
@@ -881,20 +881,20 @@
         #taxi-booking .tb-progress-item:not(.active):hover,
         #taxi-booking .tb-trip-option label:hover,
         #taxi-booking .tb-vehicle label:hover{
-            background:#f8fafc !important;
+            background:#fafafa !important;
         }
 
         #taxi-booking .tb-map{
-            background:#f8fafc !important;
+            background:#fafafa !important;
             border-color:var(--tb-border) !important;
         }
 
         #taxi-booking .tb-mini-card{
-            background:#fbfdff !important;
+            background:#fdfdfd !important;
         }
 
         #taxi-booking .tb-vehicle-media{
-            background:linear-gradient(180deg,#ffffff,#f1f5f9) !important;
+            background:linear-gradient(180deg,#ffffff,#f4f4f4) !important;
         }
 
         #taxi-booking .tb-vehicle input:checked + label{
@@ -903,11 +903,11 @@
         }
 
         #taxi-booking .tb-summary-item{
-            border-bottom-color:#edf1f7 !important;
+            border-bottom-color:#f0f0f0 !important;
         }
 
         #taxi-booking .tb-remove-stop{
-            background:#f8fafc !important;
+            background:#fafafa !important;
             border:1px solid var(--tb-border) !important;
             color:var(--tb-text) !important;
         }
@@ -927,21 +927,21 @@
         #taxi-booking{
             --tb-bg:#ffffff;
             --tb-card:#ffffff;
-            --tb-card-2:#f7f9fc;
-            --tb-border:#d7deea;
-            --tb-text:#202938;
-            --tb-muted:#69758a;
-            --tb-yellow:#092a4f;
-            --tb-yellow-2:#123f73;
-            --tb-accent-soft:#edf5ff;
+            --tb-card-2:#f9f9f9;
+            --tb-border:#dddddd;
+            --tb-text:#282828;
+            --tb-muted:#747474;
+            --tb-yellow:#191919;
+            --tb-yellow-2:#262626;
+            --tb-accent-soft:#f4f4f4;
             --tb-error:#dc2626;
-            --tb-success:#092a4f;
+            --tb-success:#191919;
             max-width:470px !important;
         }
 
         #taxi-booking .tb-wrap{
-            background:linear-gradient(180deg,#ffffff 0%,#fbfdff 100%) !important;
-            border:1px solid #e4e9f2 !important;
+            background:linear-gradient(180deg,#ffffff 0%,#fdfdfd 100%) !important;
+            border:1px solid #e8e8e8 !important;
             border-radius:26px !important;
             box-shadow:0 24px 60px rgba(15,23,42,.13) !important;
         }
@@ -949,7 +949,7 @@
         #taxi-booking .tb-top{
             padding:24px 24px 16px !important;
             border-bottom:0 !important;
-            background:linear-gradient(180deg,#ffffff 0%,#fbfdff 100%) !important;
+            background:linear-gradient(180deg,#ffffff 0%,#fdfdfd 100%) !important;
         }
 
         #taxi-booking .tb-body{
@@ -970,18 +970,18 @@
         #taxi-booking .tb-brand-title{
             font-size:23px !important;
             letter-spacing:-.6px !important;
-            color:#202938 !important;
+            color:#282828 !important;
         }
 
         #taxi-booking .tb-brand-sub{
-            color:#69758a !important;
+            color:#747474 !important;
             font-size:13px !important;
             margin-top:6px !important;
         }
 
         #taxi-booking .tb-progress{
-            background:#f6f8fb !important;
-            border:1px solid #e4e9f2 !important;
+            background:#f8f8f8 !important;
+            border:1px solid #e8e8e8 !important;
             border-radius:999px !important;
             padding:4px !important;
             gap:4px !important;
@@ -990,7 +990,7 @@
         #taxi-booking .tb-progress-item{
             border:0 !important;
             background:transparent !important;
-            color:#69758a !important;
+            color:#747474 !important;
             border-radius:999px !important;
             min-height:30px !important;
             display:flex !important;
@@ -1000,7 +1000,7 @@
         }
 
         #taxi-booking .tb-progress-item.active{
-            background:#092a4f !important;
+            background:#191919 !important;
             color:#ffffff !important;
             box-shadow:0 8px 18px rgba(9,42,79,.18) !important;
         }
@@ -1014,13 +1014,13 @@
         }
 
         #taxi-booking .tb-panel h3{
-            color:#202938 !important;
+            color:#282828 !important;
             font-size:21px !important;
             letter-spacing:-.35px !important;
         }
 
         #taxi-booking .tb-panel-sub{
-            color:#69758a !important;
+            color:#747474 !important;
         }
 
         #taxi-booking .tb-trip-type{
@@ -1033,15 +1033,15 @@
             height:48px !important;
             border-radius:14px !important;
             background:#ffffff !important;
-            border:1px solid #d7deea !important;
-            color:#202938 !important;
+            border:1px solid #dddddd !important;
+            color:#282828 !important;
             box-shadow:0 4px 12px rgba(15,23,42,.04) !important;
         }
 
         #taxi-booking .tb-trip-option input:checked + label{
-            background:#edf5ff !important;
-            border-color:#092a4f !important;
-            color:#092a4f !important;
+            background:#f4f4f4 !important;
+            border-color:#191919 !important;
+            color:#191919 !important;
             box-shadow:0 8px 22px rgba(9,42,79,.11) !important;
         }
 
@@ -1052,7 +1052,7 @@
 
         #taxi-booking .tb-field label,
         #taxi-booking .tb-passenger-label{
-            color:#202938 !important;
+            color:#282828 !important;
             font-size:12px !important;
             letter-spacing:.01em !important;
         }
@@ -1071,9 +1071,9 @@
             min-height:48px !important;
             height:48px !important;
             border-radius:14px !important;
-            border:1px solid #d7deea !important;
+            border:1px solid #dddddd !important;
             background:#ffffff !important;
-            color:#202938 !important;
+            color:#282828 !important;
             box-shadow:0 6px 16px rgba(15,23,42,.035) !important;
             padding-left:40px !important;
         }
@@ -1085,12 +1085,12 @@
 
         #taxi-booking input::placeholder,
         #taxi-booking textarea::placeholder{
-            color:#7a8597 !important;
+            color:#848484 !important;
         }
 
         #taxi-booking input:focus,
         #taxi-booking textarea:focus{
-            border-color:#092a4f !important;
+            border-color:#191919 !important;
             box-shadow:0 0 0 4px rgba(9,42,79,.10),0 8px 20px rgba(15,23,42,.05) !important;
         }
 
@@ -1099,8 +1099,8 @@
         #taxi-booking .tb-passenger-label svg,
         #taxi-booking .tb-vehicle-sub,
         #taxi-booking .tb-total{
-            color:#092a4f !important;
-            stroke:#092a4f !important;
+            color:#191919 !important;
+            stroke:#191919 !important;
         }
 
         #taxi-booking .tb-stop-btn{
@@ -1117,30 +1117,30 @@
             min-width:112px !important;
             height:40px !important;
             border-radius:13px !important;
-            border-color:#d7deea !important;
-            background:#f7f9fc !important;
+            border-color:#dddddd !important;
+            background:#f9f9f9 !important;
         }
 
         #taxi-booking .tb-counter button{
             width:38px !important;
             height:40px !important;
-            background:#edf5ff !important;
-            color:#092a4f !important;
+            background:#f4f4f4 !important;
+            color:#191919 !important;
         }
 
         #taxi-booking .tb-counter button:last-child{
-            background:#092a4f !important;
+            background:#191919 !important;
             color:#ffffff !important;
         }
 
         #taxi-booking .tb-counter span{
-            color:#202938 !important;
+            color:#282828 !important;
         }
 
         #taxi-booking .tb-main-btn,
         #taxi-booking .tb-btn-dark,
         #taxi-booking .tb-btn-whatsapp{
-            background:linear-gradient(135deg,#092a4f 0%,#123f73 100%) !important;
+            background:linear-gradient(135deg,#191919 0%,#262626 100%) !important;
             color:#ffffff !important;
             border:0 !important;
             box-shadow:0 14px 28px rgba(9,42,79,.24) !important;
@@ -1163,22 +1163,22 @@
 
         #taxi-booking .tb-btn-light{
             background:#ffffff !important;
-            color:#202938 !important;
-            border:1px solid #d7deea !important;
+            color:#282828 !important;
+            border:1px solid #dddddd !important;
         }
 
         #taxi-booking .tb-map{
             border-radius:18px !important;
-            border:1px solid #d7deea !important;
-            background:#f7f9fc !important;
+            border:1px solid #dddddd !important;
+            background:#f9f9f9 !important;
             box-shadow:0 10px 24px rgba(15,23,42,.05) !important;
         }
 
         #taxi-booking .tb-mini-card,
         #taxi-booking .tb-vehicle label{
             background:#ffffff !important;
-            border:1px solid #d7deea !important;
-            color:#202938 !important;
+            border:1px solid #dddddd !important;
+            color:#282828 !important;
             box-shadow:0 8px 20px rgba(15,23,42,.045) !important;
         }
 
@@ -1190,13 +1190,13 @@
         #taxi-booking .tb-vehicle-line,
         #taxi-booking .tb-summary-item span,
         #taxi-booking .tb-note{
-            color:#69758a !important;
+            color:#747474 !important;
         }
 
         #taxi-booking .tb-mini-card .value,
         #taxi-booking .tb-vehicle-title,
         #taxi-booking .tb-summary-item strong{
-            color:#202938 !important;
+            color:#282828 !important;
         }
 
         #taxi-booking .tb-vehicle label{
@@ -1204,28 +1204,28 @@
         }
 
         #taxi-booking .tb-vehicle input:checked + label{
-            border-color:#092a4f !important;
+            border-color:#191919 !important;
             box-shadow:0 0 0 3px rgba(9,42,79,.10),0 12px 24px rgba(9,42,79,.10) !important;
         }
 
         #taxi-booking .tb-vehicle-media{
-            background:linear-gradient(180deg,#f8fbff 0%,#eef4fb 100%) !important;
+            background:linear-gradient(180deg,#fbfbfb 0%,#f3f3f3 100%) !important;
             border-radius:15px !important;
         }
 
         #taxi-booking .tb-summary-item{
-            border-bottom:1px dashed #d7deea !important;
+            border-bottom:1px dashed #dddddd !important;
         }
 
         #taxi-booking .tb-remove-stop{
-            background:#f7f9fc !important;
-            color:#202938 !important;
-            border:1px solid #d7deea !important;
+            background:#f9f9f9 !important;
+            color:#282828 !important;
+            border:1px solid #dddddd !important;
         }
 
         /* Google Places dropdown mooier maken en icoontjes in de suggestielijst verbergen */
         .pac-container{
-            border:1px solid #d7deea !important;
+            border:1px solid #dddddd !important;
             border-radius:16px !important;
             box-shadow:0 18px 40px rgba(15,23,42,.16) !important;
             margin-top:8px !important;
@@ -1234,12 +1234,12 @@
         }
         .pac-item{
             padding:10px 14px !important;
-            border-top:1px solid #eef2f7 !important;
-            color:#69758a !important;
+            border-top:1px solid #f1f1f1 !important;
+            color:#747474 !important;
         }
         .pac-item:first-child{border-top:0 !important;}
-        .pac-item:hover{background:#edf5ff !important;}
-        .pac-item-query{color:#202938 !important;font-weight:800 !important;}
+        .pac-item:hover{background:#f4f4f4 !important;}
+        .pac-item-query{color:#282828 !important;font-weight:800 !important;}
         .pac-icon{display:none !important;}
 
         @media (max-width: 480px){
@@ -1275,15 +1275,15 @@
            Rustiger, moderner en dichter bij het voorbeeld.
            ========================================================= */
         #taxi-booking{
-            --tb-navy:#071f3d;
-            --tb-navy-2:#0d315f;
-            --tb-navy-soft:#eaf2fb;
-            --tb-ink:#182233;
-            --tb-muted:#6b7586;
-            --tb-line:#dfe6f0;
-            --tb-line-2:#eef2f7;
+            --tb-navy:#1b1b1b;
+            --tb-navy-2:#1e1e1e;
+            --tb-navy-soft:#f1f1f1;
+            --tb-ink:#212121;
+            --tb-muted:#747474;
+            --tb-line:#e5e5e5;
+            --tb-line-2:#f1f1f1;
             --tb-surface:#ffffff;
-            --tb-soft:#f7f9fc;
+            --tb-soft:#f9f9f9;
             --tb-warm:#fffaf0;
             --tb-gold:#f3c04f;
             --tb-yellow:var(--tb-navy);
@@ -1332,7 +1332,7 @@
 
         #taxi-booking .tb-brand-sub{
             margin:6px 0 0 !important;
-            color:#7a8494 !important;
+            color:#838383 !important;
             font-size:13px !important;
             line-height:1.3 !important;
             font-weight:600 !important;
@@ -1354,7 +1354,7 @@
             padding:0 !important;
             border:0 !important;
             border-radius:999px !important;
-            background:#e8edf4 !important;
+            background:#ececec !important;
             color:transparent !important;
             font-size:0 !important;
             overflow:hidden !important;
@@ -1471,7 +1471,7 @@
 
         #taxi-booking input::placeholder,
         #taxi-booking textarea::placeholder{
-            color:#7d8798 !important;
+            color:#868686 !important;
             font-weight:600 !important;
         }
 
@@ -1535,13 +1535,13 @@
         }
 
         #taxi-booking .tb-passenger-label svg{
-            stroke:#7b8798 !important;
+            stroke:#858585 !important;
         }
 
         #taxi-booking .tb-counter{
             min-width:106px !important;
             height:40px !important;
-            background:#f4f7fb !important;
+            background:#f7f7f7 !important;
             border:1px solid var(--tb-line) !important;
             border-radius:12px !important;
             overflow:hidden !important;
@@ -1613,7 +1613,7 @@
 
         #taxi-booking .tb-mini-card{
             border:1px solid var(--tb-line) !important;
-            background:#fbfdff !important;
+            background:#fdfdfd !important;
             border-radius:14px !important;
             padding:9px !important;
             box-shadow:0 5px 16px rgba(15,23,42,.04) !important;
@@ -1649,7 +1649,7 @@
         }
 
         #taxi-booking .tb-vehicle-media{
-            background:linear-gradient(180deg,#f8fbff 0%,#eef4fb 100%) !important;
+            background:linear-gradient(180deg,#fbfbfb 0%,#f3f3f3 100%) !important;
             border-radius:14px !important;
         }
 
@@ -1686,18 +1686,18 @@
         }
 
         #taxi-booking .tb-summary-item{
-            border-bottom:1px dashed #dfe6f0 !important;
+            border-bottom:1px dashed #e5e5e5 !important;
         }
 
         #taxi-booking .tb-remove-stop{
             border-radius:12px !important;
-            background:#f7f9fc !important;
+            background:#f9f9f9 !important;
             border:1px solid var(--tb-line) !important;
             color:var(--tb-ink) !important;
         }
 
         .pac-container{
-            border:1px solid #dfe6f0 !important;
+            border:1px solid #e5e5e5 !important;
             border-radius:15px !important;
             box-shadow:0 18px 44px rgba(15,23,42,.18) !important;
             margin-top:7px !important;
@@ -1706,14 +1706,14 @@
         }
         .pac-item{
             padding:11px 14px !important;
-            border-top:1px solid #eef2f7 !important;
-            color:#6b7586 !important;
+            border-top:1px solid #f1f1f1 !important;
+            color:#747474 !important;
             font-size:12px !important;
             line-height:1.35 !important;
         }
         .pac-item:first-child{border-top:0 !important;}
-        .pac-item:hover,.pac-item-selected{background:#eaf2fb !important;}
-        .pac-item-query{color:#182233 !important;font-weight:850 !important;}
+        .pac-item:hover,.pac-item-selected{background:#f1f1f1 !important;}
+        .pac-item-query{color:#212121 !important;font-weight:850 !important;}
         .pac-icon{display:none !important;}
 
         @media (max-width:480px){
@@ -1769,7 +1769,7 @@
             right:12.5% !important;
             top:22px !important;
             height:2px !important;
-            background:#e0e7f1 !important;
+            background:#e6e6e6 !important;
             border-radius:999px !important;
             z-index:0 !important;
         }
@@ -1788,7 +1788,7 @@
             border-radius:0 !important;
             background:transparent !important;
             box-shadow:none !important;
-            color:#7b8798 !important;
+            color:#858585 !important;
             font-size:11px !important;
             font-weight:850 !important;
             line-height:1.1 !important;
@@ -1806,8 +1806,8 @@
             align-items:center !important;
             justify-content:center !important;
             background:#ffffff !important;
-            border:2px solid #dbe4f0 !important;
-            color:#718096 !important;
+            border:2px solid #e3e3e3 !important;
+            color:#7e7e7e !important;
             font-size:12px !important;
             font-weight:950 !important;
             box-shadow:0 8px 18px rgba(15,23,42,.07) !important;
@@ -1817,7 +1817,7 @@
         #taxi-booking .tb-progress-label{
             display:block !important;
             max-width:74px !important;
-            color:#7b8798 !important;
+            color:#858585 !important;
             font-size:10.5px !important;
             font-weight:850 !important;
             line-height:1.15 !important;
@@ -1853,7 +1853,7 @@
         }
 
         #taxi-booking .tb-progress-item.active .tb-progress-label{
-            color:#17233a !important;
+            color:#222222 !important;
             font-weight:950 !important;
         }
 
@@ -1889,17 +1889,17 @@
            DEFINITIEVE STRAKKE VERSIE - WIT + DONKERBLAUW V3
            ========================================================= */
         #taxi-booking{
-            --tb-navy:#06264a !important;
-            --tb-navy-2:#0b376c !important;
-            --tb-navy-soft:#eef6ff !important;
-            --tb-ink:#07172d !important;
-            --tb-muted:#66758a !important;
-            --tb-line:#dce7f4 !important;
-            --tb-soft:#f8fbff !important;
+            --tb-navy:#161616 !important;
+            --tb-navy-2:#212121 !important;
+            --tb-navy-soft:#f5f5f5 !important;
+            --tb-ink:#151515 !important;
+            --tb-muted:#737373 !important;
+            --tb-line:#e5e5e5 !important;
+            --tb-soft:#fbfbfb !important;
             --tb-card:#ffffff !important;
-            --tb-card-2:#f7faff !important;
-            --tb-text:#07172d !important;
-            --tb-border:#dce7f4 !important;
+            --tb-card-2:#fafafa !important;
+            --tb-text:#151515 !important;
+            --tb-border:#e5e5e5 !important;
             max-width:540px !important;
             width:100% !important;
             color:var(--tb-ink) !important;
@@ -1908,15 +1908,15 @@
 
         #taxi-booking .tb-wrap{
             background:#ffffff !important;
-            border:1px solid #e3edf8 !important;
+            border:1px solid #ebebeb !important;
             border-radius:28px !important;
             box-shadow:0 26px 70px rgba(6,38,74,.13) !important;
             overflow:hidden !important;
         }
 
         #taxi-booking .tb-top{
-            background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%) !important;
-            border-bottom:1px solid #eef3fa !important;
+            background:linear-gradient(180deg,#ffffff 0%,#fbfbfb 100%) !important;
+            border-bottom:1px solid #f2f2f2 !important;
             padding:24px 26px 17px !important;
             text-align:center !important;
         }
@@ -1995,9 +1995,9 @@
             display:flex !important;
             align-items:center !important;
             justify-content:center !important;
-            background:#f6f9fd !important;
-            border:1px solid #cfdbeb !important;
-            color:#6c7a8d !important;
+            background:#f9f9f9 !important;
+            border:1px solid #d9d9d9 !important;
+            color:#787878 !important;
             font-size:11px !important;
             font-weight:950 !important;
             box-shadow:none !important;
@@ -2006,7 +2006,7 @@
 
         #taxi-booking .tb-progress-label{
             display:block !important;
-            color:#5f6f84 !important;
+            color:#6d6d6d !important;
             font-size:11px !important;
             line-height:1 !important;
             font-weight:850 !important;
@@ -2018,7 +2018,7 @@
 
         #taxi-booking .tb-progress-item.done{
             background:var(--tb-navy-soft) !important;
-            border-color:#c8dcf2 !important;
+            border-color:#d8d8d8 !important;
         }
 
         #taxi-booking .tb-progress-item.done .tb-progress-dot{
@@ -2177,7 +2177,7 @@
 
         #taxi-booking input::placeholder,
         #taxi-booking textarea::placeholder{
-            color:#7e8ba0 !important;
+            color:#898989 !important;
             font-weight:600 !important;
         }
 
@@ -2249,7 +2249,7 @@
         #taxi-booking .tb-counter{
             min-width:120px !important;
             height:44px !important;
-            background:#f5f8fc !important;
+            background:#f8f8f8 !important;
             border:1px solid var(--tb-line) !important;
             border-radius:15px !important;
             overflow:hidden !important;
@@ -2319,7 +2319,7 @@
         }
 
         #taxi-booking .tb-mini-card{
-            background:#f8fbff !important;
+            background:#fbfbfb !important;
             border:1px solid var(--tb-line) !important;
             border-radius:16px !important;
             padding:12px !important;
@@ -2354,12 +2354,12 @@
 
         #taxi-booking .tb-vehicle input:checked + label{
             border-color:var(--tb-navy) !important;
-            background:#fbfdff !important;
+            background:#fdfdfd !important;
             box-shadow:0 0 0 4px rgba(6,38,74,.08),0 14px 30px rgba(6,38,74,.11) !important;
         }
 
         #taxi-booking .tb-vehicle-media{
-            background:linear-gradient(180deg,#f6faff 0%,#eef6ff 100%) !important;
+            background:linear-gradient(180deg,#f9f9f9 0%,#f5f5f5 100%) !important;
             border-radius:15px !important;
         }
 
@@ -2399,7 +2399,7 @@
         }
 
         #taxi-booking .tb-summary-item{
-            border-bottom:1px dashed #dbe6f3 !important;
+            border-bottom:1px dashed #e4e4e4 !important;
         }
 
         #taxi-booking .tb-total{
@@ -2412,18 +2412,18 @@
         }
 
         #taxi-booking .tb-success{
-            color:#15803d !important;
+            color:#595959 !important;
         }
 
         #taxi-booking .tb-remove-stop{
             border-radius:14px !important;
-            background:#f7faff !important;
+            background:#fafafa !important;
             border:1px solid var(--tb-line) !important;
             color:var(--tb-ink) !important;
         }
 
         .pac-container{
-            border:1px solid #dbe6f3 !important;
+            border:1px solid #e4e4e4 !important;
             border-radius:16px !important;
             box-shadow:0 18px 44px rgba(6,38,74,.18) !important;
             margin-top:8px !important;
@@ -2433,15 +2433,15 @@
 
         .pac-item{
             padding:11px 14px !important;
-            border-top:1px solid #edf3fa !important;
-            color:#66758a !important;
+            border-top:1px solid #f2f2f2 !important;
+            color:#737373 !important;
             font-size:12px !important;
             line-height:1.35 !important;
         }
 
         .pac-item:first-child{border-top:0 !important;}
-        .pac-item:hover,.pac-item-selected{background:#eef6ff !important;}
-        .pac-item-query{color:#07172d !important;font-weight:850 !important;}
+        .pac-item:hover,.pac-item-selected{background:#f5f5f5 !important;}
+        .pac-item-query{color:#151515 !important;font-weight:850 !important;}
         .pac-icon{display:none !important;}
 
         @media (max-width:480px){
@@ -2829,7 +2829,7 @@
             left:40px !important;
             top:50% !important;
             transform:translateY(-50%) !important;
-            color:#7a8494 !important;
+            color:#838383 !important;
             font-size:13px !important;
             line-height:1 !important;
             font-weight:650 !important;
