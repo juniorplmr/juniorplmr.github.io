@@ -414,6 +414,24 @@
                     wrap.appendChild(placeholder);
                 }
                 placeholder.textContent = item.text;
+                placeholder.style.userSelect = 'none';
+                placeholder.style.pointerEvents = 'none';
+
+                wrap.addEventListener('click', function(event){
+                    const input = item.el;
+                    if(input.disabled || input.readOnly) return;
+                    if(event.target !== input) input.focus();
+                    if(typeof input.showPicker === 'function'){
+                        try {
+                            input.showPicker();
+                            return;
+                        } catch (error) {
+                            // Laat de browser de invoer zelf afhandelen.
+                        }
+                    }
+                    if(event.target !== input) input.click();
+                });
+
 
                 function syncPlaceholder(){
                     const empty = !item.el.value;
