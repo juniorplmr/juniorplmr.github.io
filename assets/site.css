@@ -43,7 +43,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
 
 .hero {
     position: relative; isolation: isolate; overflow: clip; padding: 37px 0 41px; color: #fff;
-    background: radial-gradient(ellipse at 69% 125%, #404040 0, transparent 57%), linear-gradient(114deg,#191919 3%,#232323 65%,#343434 100%);
+    background: radial-gradient(ellipse at 69% 125%, #166dcc 0, transparent 57%), linear-gradient(114deg,#061c39 3%,#0b3978 65%,#0759b8 100%);
 }
 .hero::before { content: ''; position: absolute; z-index: -1; inset: auto auto -270px -150px; width: min(890px,85vw); height: 470px; border: 1px solid #9fc7ff22; border-radius: 50%; box-shadow: 0 0 0 35px #83b6ff0c, 0 0 0 76px #83b6ff0b; transform: rotate(-13deg); }
 .hero-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(385px,480px); align-items: center; gap: clamp(26px,5.6vw,86px); }
@@ -328,7 +328,6 @@ footer { background: var(--navy); color: #fff; padding: 29px 0 60px; }
   .review-progress:not([hidden]) { display: block; position: relative; width: min(150px, 60%); height: 3px; margin: 20px auto 0; border-radius: 999px; background: #c1c1c1; overflow: hidden; }
   .review-progress span { position: absolute; inset-block: 0; border-radius: inherit; background: #545454; }
 }
-.hero {background:linear-gradient(115deg,#061c39 0%,#093c78 70%,#0856a2 100%)}
 .hero-title, h2,h3,.pills a,.nav-menu a,.hero p {overflow-wrap:anywhere}
 .hero-title span {color:#acdeff}
 .connections{margin:28px 0;padding:24px;background:#eef6ff;border-radius:20px}
@@ -340,6 +339,5 @@ footer { background: var(--navy); color: #fff; padding: 29px 0 60px; }
 .fleet p{margin:0}
 .article-intro img[src$="bus.png"]{object-fit:contain}
 @media(max-width:680px){.fleet{grid-template-columns:1fr;gap:4px}.connections{padding:16px}}
-.hero::before{display:none}
 @media(max-width:800px){.hero-actions a{white-space:normal}.mobile-nav-panel .nav-menu{max-height:42vh}}
 
