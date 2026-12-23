@@ -220,9 +220,6 @@
                                         </div>
                                         <div class="tb-vehicle-title">${esc(config.voertuigen.auto.naam)}</div>
                                         <div class="tb-vehicle-sub">${esc(config.voertuigen.auto.personen)}</div>
-                                        <div class="tb-vehicle-line">Starttarief: € ${num(config.voertuigen.auto.start)}</div>
-                                        <div class="tb-vehicle-line">Kilometertarief: € ${num(config.voertuigen.auto.km)}</div>
-                                        <div class="tb-vehicle-line">Minuuttarief: € ${num(config.voertuigen.auto.minuut)}</div>
                                     </label>
                                 </div>
 
@@ -234,9 +231,6 @@
                                         </div>
                                         <div class="tb-vehicle-title">${esc(config.voertuigen.bus.naam)}</div>
                                         <div class="tb-vehicle-sub">${esc(config.voertuigen.bus.personen)}</div>
-                                        <div class="tb-vehicle-line">Starttarief: € ${num(config.voertuigen.bus.start)}</div>
-                                        <div class="tb-vehicle-line">Kilometertarief: € ${num(config.voertuigen.bus.km)}</div>
-                                        <div class="tb-vehicle-line">Minuuttarief: € ${num(config.voertuigen.bus.minuut)}</div>
                                     </label>
                                 </div>
                             </div>
