@@ -11,3 +11,15 @@ mobileMenu.addEventListener('keydown', (event) => {
         mobileMenuToggle.focus();
     }
 });
+
+
+const submenus = document.querySelectorAll('.desktop-nav details, .mobile-nav-panel details');
+for (const menu of submenus) {
+    menu.setAttribute('name', 'tco-navigation');
+    // Ook voor browsers zonder ondersteuning voor gegroepeerde details.
+    menu.querySelector('summary').addEventListener('click', () => {
+        for (const other of submenus) {
+            if (other !== menu) other.open = false;
+        }
+    });
+}
