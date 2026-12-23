@@ -96,7 +96,7 @@ h2 { font-size: clamp(30px,3.5vw,48px); margin-bottom: 16px; }
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .pills a { padding: 5px 11px; background: var(--light); border: 1px solid var(--line); border-radius: 6px; text-decoration: none; font-size: 13px; }
 .pills a:hover { background: #eaeaea; }
-.contact-panel { padding: 40px 0; color: #fff; background: linear-gradient(108deg,#232323,#323232); }
+.contact-panel { padding: 40px 0; color: #fff; background: linear-gradient(108deg, #0a3772, #0956a6); }
 .contact-inner, .contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .contact-inner { justify-content: space-between; gap: 20px; }
 .contact-inner h2 { margin-bottom: 7px; font-size: clamp(25px,3vw,39px); }
@@ -328,7 +328,7 @@ footer { background: var(--navy); color: #fff; padding: 29px 0 60px; }
   .review-progress:not([hidden]) { display: block; position: relative; width: min(150px, 60%); height: 3px; margin: 20px auto 0; border-radius: 999px; background: #c1c1c1; overflow: hidden; }
   .review-progress span { position: absolute; inset-block: 0; border-radius: inherit; background: #545454; }
 }
-.hero, .contact-panel {background:linear-gradient(115deg,#061c39 0%,#093c78 70%,#0856a2 100%)}
+.hero {background:linear-gradient(115deg,#061c39 0%,#093c78 70%,#0856a2 100%)}
 .hero-title, h2,h3,.pills a,.nav-menu a,.hero p {overflow-wrap:anywhere}
 .hero-title span {color:#acdeff}
 .connections{margin:28px 0;padding:24px;background:#eef6ff;border-radius:20px}
